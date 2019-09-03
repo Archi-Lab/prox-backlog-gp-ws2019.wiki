@@ -1,4 +1,4 @@
-Ausgegebenes Ziel des Projektes war die Weiterentwicklung der Projekt und Themenbörse zu einem **Minimum Viable Product (MVP)**, dass Dozenten die Möglichkeit bietet, **Projekte** (PP, BA, MA, ...) **anzulegen** und zu **bearbeiten** und Studenten nach geeigneten **Projekten suchen** können. Zusätzlich sollten einige Projekte von ausgewählten Professoren zum Start eingetragen werden.
+Das Ziel des Projektes besteht darin, den Stand des letzten Guides Projekts weiterzuentwickeln und neue Features hinzuzufügen. Im Sommersemster 2019 wurde Prox als Minimum Viable Product (MVP) implementiert. Auf Grundlage einer Bachelorarbeit sollen nun neue Features hinzugefügt werden, um vor allem das Anlegen, Bearbeiten und Suchen/Betrachten von Projekten zu verbessern. 
 
 Die konkreten Aufgaben wurden in den einzelnen Sprints festgelegt und können hier nachgelesen werden:
 
