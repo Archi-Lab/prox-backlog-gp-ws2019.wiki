@@ -40,9 +40,3 @@ Das Vorgehen verlief in der Form eines iterativen Ansatzes, indem jeweils ein Sp
 [Sprint 3](Sprint-3)
 
 
-
-### Übergreifende Desingentscheidungen
-
-[Design Entscheidungen](Design_entscheidungen)
-
-
