@@ -4,18 +4,17 @@ Zeitraum: 02.09.2019 bis 11.09.2019
 Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
 Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
 
-### [Epic 1: Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
+### Epic 1: [Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
 #### Issue: [Im Editor Auswahlmöglichkeit für Projekttyp anpassen](https://github.com/archi-lab/prox-web-client/issues/46)
 #### Issue: [Im Editor Auswahlmöglichkeit für Studiengang anpassen](https://github.com/archi-lab/prox-web-client/issues/47)
 #### Issue: [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)
 #### Issue: [Neue Filtermethode nach Modultyp](https://github.com/archi-lab/prox-module-service/issues/7)
-
 #### Issue: [Abbildung von Projekttypen (unterstützt: PP, BA, MA)](https://github.com/archi-lab/prox-module-service/issues/4)
 #### Issue: [API des Module Service anpassen](https://github.com/archi-lab/prox-module-service/issues/5)
 #### Issue: [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)
 
 
-### [Epic 2: Erweiterter Projekteditor](https://github.com/Archi-Lab/prox-backlog-ws19/issues/2)
+### Epic 2: [Erweiterter Projekteditor](https://github.com/Archi-Lab/prox-backlog-ws19/issues/2)
 #### Issue: [Layout um neue Felder erweitern](https://github.com/archi-lab/prox-web-client/issues/48)
 #### Issue: [Project Model anpassen](https)
 #### Issue: [Abbildung](https://github.com/archi-lab/prox-web-client/issues/52)
@@ -24,7 +23,7 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 #### Issue: [Alte Daten migrieren](https://github.com/archi-lab/prox-project-service/issues/23)
 
 
-### [Epic 3: Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
+### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
 #### Issue: [Darstellung der neuen Felder in der Übersicht](https://github.com/archi-lab/prox-web-client/issues/50)
 #### Issue: [Darstellung der neuen Felder in den Projektdetails](https://github.com/archi-lab/prox-web-client/issues/51)
 #### Issue: [Anpassung der Suche (URL)](https://github.com/archi-lab/prox-web-client/issues/49)
