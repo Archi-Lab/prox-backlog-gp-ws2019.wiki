@@ -1,6 +1,6 @@
 
 # Zeiten
-Zur Durchführung des Projektes standen sechs Wochen vom 06.03.2019 bis zum 12.04.2019 zur Verfügung. In jeder Woche wurde von Mittwoch bis Freitag in Vollzeit an dem Projekt gearbeitet.
+Zur Durchführung des Projektes standen sechs Wochen vom 02.09.2019 bis zum 09.10.2019 zur Verfügung. In jeder Woche wurde von Montag bis Mittwoch in Vollzeit an dem Projekt gearbeitet.
    
 ![Sprints](images/prox_sprints.PNG)
 
@@ -18,4 +18,4 @@ Da wir in einem kleinen Team mit nur drei Mitgliedern gearbeitet haben, war der 
 Alle zwei Wochen freitags nachmittags wurde das Sprint Review durchgeführt. Dabei stellt das Entwicklerteam dem Product Owner die Ergebnisse des Sprints vor. Diese werden dann vom Product Owner akzeptiert oder noch einmal für den nächsten Sprint eingeplant.
 
 # Backlog 
-Zur Organisation der einzelnen Aufgaben wurde das Backlog des Prox Projektes verwendet, mit Verweisen auf die einzelnen Microservice-Projekte ([Backlog](https://github.com/Archi-Lab/prox-backlog/projects#zenhub)). In der Spalte Backlog befinden sich alle noch offenen Aufgaben und beim Sprint Planning werden vom Product Owner Aufgaben ausgewählt und in die Spalte Sprint verschoben. Während das Team die Aufgaben bearbeitet werden diese zuerst in Started und bei Fertigstellung in Done geschoben. Die Spalte Closed ist dem Product Owner vorbehalten, welcher am Ende entscheidet, ob die Aufgabe endgültig fertig ist.
+Zur Organisation der einzelnen Aufgaben wurde das Backlog des Prox Projektes verwendet, mit Verweisen auf die einzelnen Microservice-Projekte. In der Spalte Backlog befinden sich alle noch offenen Aufgaben und beim Sprint Planning werden vom Product Owner Aufgaben ausgewählt und in die Spalte Sprint verschoben. Während das Team die Aufgaben bearbeitet werden diese zuerst in Started und bei Fertigstellung in Done geschoben. Die Spalte Closed ist dem Product Owner vorbehalten, welcher am Ende entscheidet, ob die Aufgabe endgültig fertig ist.
