@@ -21,13 +21,13 @@ Ziel des Projektes ist es, den vorhandenen Service "Projekt- und Themenbörse" w
 Hierzu sind auch die Aspekte Datensicherheit und Authentifizierung zu beachten.
 
 
-[Zielsetzung](https://github.com/Archi-Lab/prox-documentation-gp-ws2019/wiki/Zielsetzung)
+[Zielsetzung](Zielsetzung)
 
 ### Vorgehen
 
 Das Vorgehen verlief in der Form eines iterativen Ansatzes, indem jeweils ein Sprint geplant und durchgeführt wurde.
 
-[Vorgehen](https://github.com/Archi-Lab/prox-documentation-gp-ws2019/wiki/Vorgehen)
+[Vorgehen](Vorgehen)
 
 
 
