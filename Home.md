@@ -16,10 +16,7 @@
 
 ### Beschreibung und Zielsetzung
 
-Ziel des Projektes ist es, den vorhandenen Service "Projekt- und Themenbörse" weiterzuentwickeln und ein MVP zu entwickeln, damit der Service offiziel verwendet werden kann.
-
-Hierzu sind auch die Aspekte Datensicherheit und Authentifizierung zu beachten.
-
+Ziel des Projektes ist es, den vorhandenen Service "PROX" weiterzuentwickeln und neue Features zu implementieren.
 
 [Zielsetzung](Zielsetzung)
 
