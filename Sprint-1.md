@@ -24,9 +24,12 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 #### Project Service
 **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   
 **Issue:** [Neue Felder Voraussetzung und Projektbeschreibung](https://github.com/archi-lab/prox-project-service/issues/22)   
-**Issue:** [Alte Daten migrieren](https://github.com/archi-lab/prox-project-service/issues/23)   
-
-
+**Issue:** [Alte Daten migrieren](https://github.com/archi-lab/prox-project-service/issues/23)  
+    
+Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die Kurzbeschreibung und zusätzlich sollten eine Projektbeschreibung und optionale Vorraussetzungen hinzugefügt werden. Zusätzlich dazu sollten die bisherigen Daten erhalten bleiben und mittels Datenbankmigration auf das neue Schema übertragen werden.    
+     
+**Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert.   
+   
 ### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
 #### Web Client
 **Issue:** [Darstellung der neuen Felder in der Übersicht](https://github.com/archi-lab/prox-web-client/issues/50)   
