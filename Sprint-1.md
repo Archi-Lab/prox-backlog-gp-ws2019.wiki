@@ -73,4 +73,19 @@ Die Projektinformationen in der Projektliste und in den Projektdetails sollten u
 
 Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
 
-**Ergebnis** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
+**Ergebnis:** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
+   
+**Issue:** [Regelmäßig Module von Hops laden](https://github.com/archi-lab/prox-module-service/issues/9)   
+   
+Der Module Service soll nicht nur beim Start Module vom Hops laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen.      
+
+**Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module aus dem Hops in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Module Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Beide Zeiten können in den Application Properties eingestellt werden. 
+
+#### Project Service
+**Issue:** [Regelmäßig Module updaten](https://github.com/Archi-Lab/prox-project-service/issues/25)   
+   
+Der Project Service soll nicht nur beim Start Module vom Mode Service laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen. Zusätzlich soll die Abhängigkeit zum Modul Service aufgelöst werden, dass dieser immer zuerst gestartet werden muss.     
+
+**Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module vom Module Service in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Project Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Zusätzlich gibt es eine Zeit (inital delay), um die erste Abfrage zu verzögern. Alle Zeiten können in den Application Properties eingestellt werden. 
+
+
