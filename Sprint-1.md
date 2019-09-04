@@ -9,10 +9,25 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 **Issue:** [Im Editor Auswahlmöglichkeit für Projekttyp anpassen](https://github.com/archi-lab/prox-web-client/issues/46)   
 **Issue:** [Im Editor Auswahlmöglichkeit für Studiengang anpassen](https://github.com/archi-lab/prox-web-client/issues/47)   
 #### Module Service
-**Issue:** [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)   
 **Issue:** [Neue Filtermethode nach Modultyp](https://github.com/archi-lab/prox-module-service/issues/7)   
+
+Module sollen nach Projekttyp gefiltert werden können. Es gibt dabei die Typen PP, BA und MA
+
+** Ergebnis ** [Filter nach Projekttyp](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+ 
+**Issue:** [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)   
 **Issue:** [Abbildung von Projekttypen (unterstützt: PP, BA, MA)](https://github.com/archi-lab/prox-module-service/issues/4)   
+
+Jedem Modul soll ein Projekttyp zugeordnet werden. Unterschieden wird zwischen PP, BA, MA und Modulen ohne Projekttyp (Undefined)
+
+** Ergebnis ** [Projekttypen in Modulen](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+
 **Issue:** [API des Module Service anpassen](https://github.com/archi-lab/prox-module-service/issues/5)    
+
+Die API des Module Service sollte an die neuen Prjekttypen angepasst werden.
+
+** Ergebnis ** Die API wird von spring automatisch angepasst.
+
 #### Project Service  
 **Issue:** [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)   
 
@@ -40,3 +55,10 @@ Die Projektinformationen in der Projektliste und in den Projektdetails sollten u
 
 **Ergebnis:** Das Feld description wurde in der project list durch shortDescription ersetzt. Die project details wurden um die Felder shortDescription und requirement erweitert.
 
+## Sonstiges
+#### Module Service
+**Issue:** [Import der Module optimieren](https://github.com/Archi-Lab/prox-module-service/issues/8)   
+
+Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
+
+** Ergebnis ** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
