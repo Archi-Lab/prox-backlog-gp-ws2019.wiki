@@ -13,20 +13,20 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 
 Module sollen nach Projekttyp gefiltert werden können. Es gibt dabei die Typen PP, BA und MA
 
-** Ergebnis ** [Filter nach Projekttyp](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+**Ergebnis** [Filter nach Projekttyp](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
  
 **Issue:** [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)   
 **Issue:** [Abbildung von Projekttypen (unterstützt: PP, BA, MA)](https://github.com/archi-lab/prox-module-service/issues/4)   
 
 Jedem Modul soll ein Projekttyp zugeordnet werden. Unterschieden wird zwischen PP, BA, MA und Modulen ohne Projekttyp (Undefined)
 
-** Ergebnis ** [Projekttypen in Modulen](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+**Ergebnis** [Projekttypen in Modulen](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
 
 **Issue:** [API des Module Service anpassen](https://github.com/archi-lab/prox-module-service/issues/5)    
 
 Die API des Module Service sollte an die neuen Prjekttypen angepasst werden.
 
-** Ergebnis ** Die API wird von spring automatisch angepasst.
+**Ergebnis** Die API wird von spring automatisch angepasst.
 
 #### Project Service  
 **Issue:** [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)   
@@ -61,4 +61,4 @@ Die Projektinformationen in der Projektliste und in den Projektdetails sollten u
 
 Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
 
-** Ergebnis ** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
+**Ergebnis** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
