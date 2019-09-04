@@ -35,11 +35,15 @@ Die Datenstrukturen im project-service müssen an die neuen Datenstrukturen im m
 
 **Ergebnis:** Es wurde das Enum Projettype angelegt, welches die Werte PP, BA und MA besitzt. Die Modulklasse hat dieses Enum als Feld bekommen, indem der Projekttype des Moduls festgehalten ist. Der Type wird beim import der Daten aus dem module-service gesetzt. 
 
-**Issue:** [Import an neue API/Daten-Strukturen anpassen)](https://github.com/archi-lab/prox-project-service/issues/24)   
+**Issue:** [Import an neue API/Daten-Strukturen anpassen](https://github.com/archi-lab/prox-project-service/issues/24)   
 
 Die Datenstrukturen wurden im module-service geändert. Der project-service muss diese Daten korrekt importieren und in die eigenen Strukturen überführen.
 
 **Ergebnis:** Der project-service filtert die importierten Daten des module-services nach den Projekttypen PP BA MA und speichert nur diese ab, welche die relevanten Typen besitzt.
+
+**Issue:** [Anzahl der Zeichen für Projektsbeschreibung, etc. auf 10.000 setzen](https://github.com/Archi-Lab/prox-project-service/issues/26)   
+
+**Issue:** [Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten => Recherche](https://github.com/Archi-Lab/prox-project-service/issues/27)     
 
 
 
@@ -55,7 +59,10 @@ Die Datenstrukturen wurden im module-service geändert. Der project-service muss
     
 Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die Kurzbeschreibung und zusätzlich sollten eine Projektbeschreibung und optionale Vorraussetzungen hinzugefügt werden. Zusätzlich dazu sollten die bisherigen Daten erhalten bleiben und mittels Datenbankmigration auf das neue Schema übertragen werden.    
      
-**Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert.   
+**Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert. 
+   
+**Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)   
+  
 
 ### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
 #### Web Client
