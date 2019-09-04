@@ -14,7 +14,7 @@ Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung be
 Module sollen nach Projekttyp gefiltert werden können. Es gibt dabei die Typen PP, BA und MA
 
 **Ergebnis** [Filter nach Projekttyp](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
- 
+
 **Issue:** [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)   
 **Issue:** [Abbildung von Projekttypen (unterstützt: PP, BA, MA)](https://github.com/archi-lab/prox-module-service/issues/4)   
 
@@ -29,7 +29,19 @@ Die API des Module Service sollte an die neuen Prjekttypen angepasst werden.
 **Ergebnis** Die API wird von spring automatisch angepasst.
 
 #### Project Service  
-**Issue:** [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)   
+**Issue:** [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)  
+
+Die Datenstrukturen im project-service müssen an die neuen Datenstrukturen im module-service angepasst werden. Es soll der Projekttype unterstützt werden. Dieser soll in Beziehung zum Studiengang stehen.
+
+**Ergebnis:** Es wurde das Enum Projettype angelegt, welches die Werte PP, BA und MA besitzt. Die Modulklasse hat dieses Enum als Feld bekommen, indem der Projekttype des Moduls festgehalten ist. Der Type wird beim import der Daten aus dem module-service gesetzt. 
+
+**Issue:** [Import an neue API/Daten-Strukturen anpassen)](https://github.com/archi-lab/prox-project-service/issues/24)   
+
+Die Datenstrukturen wurden im module-service geändert. Der project-service muss diese Daten korrekt importieren und in die eigenen Strukturen überführen.
+
+**Ergebnis:** Der project-service filtert die importierten Daten des module-services nach den Projekttypen PP BA MA und speichert nur diese ab, welche die relevanten Typen besitzt.
+
+
 
 
 ### Epic 2: [Erweiterter Projekteditor](https://github.com/Archi-Lab/prox-backlog-ws19/issues/2)
@@ -44,7 +56,7 @@ Die API des Module Service sollte an die neuen Prjekttypen angepasst werden.
 Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die Kurzbeschreibung und zusätzlich sollten eine Projektbeschreibung und optionale Vorraussetzungen hinzugefügt werden. Zusätzlich dazu sollten die bisherigen Daten erhalten bleiben und mittels Datenbankmigration auf das neue Schema übertragen werden.    
      
 **Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert.   
-   
+
 ### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
 #### Web Client
 **Issue:** [Darstellung der neuen Felder in der Übersicht](https://github.com/archi-lab/prox-web-client/issues/50)   
