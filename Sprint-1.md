@@ -36,4 +36,7 @@ Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die K
 **Issue:** [Darstellung der neuen Felder in den Projektdetails](https://github.com/archi-lab/prox-web-client/issues/51)   
 **Issue:** [Anpassung der Suche (URL)](https://github.com/archi-lab/prox-web-client/issues/49)   
 
+Die Projektinformationen in der Projektliste und in den Projektdetails sollten um zusätzliche Felder erweitert und überarbeitet werden. In der Projektliste sollte anstelle der Beschreibung nur eine kurze Beschreibung angezeigt werden. In den Projektdetails sollte anschließend die lange Beschreibung, sowie die Voraussetzungen zur Teilnahme an dem Projekt, angezeigt werden.
+
+**Ergebnis:** Das Feld description wurde in der project list durch shortDescription ersetzt. Die project details wurden um die Felder shortDescription und requirement erweitert.
 
