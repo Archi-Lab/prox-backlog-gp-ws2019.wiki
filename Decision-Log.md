@@ -1,0 +1,21 @@
+# Decision Log
+
+## 04.09.2019
+
+### UI: Alle Module eines Studiengangs auswählen
+Es soll eine zusätzliche Möglichkeit geben, alle Studiengänge/Module auszuwählen.
+
+### Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten
+Weitere Recherche notwendig und mit Julian besprechen.
+
+### Anzahl der Zeichen für Projektsbeschreibung, etc.
+Für alle strings wird eine Maximallänge von 10.000 Zeichen eingestellt, um jeden "normalen" Inhalt speichern zu können.
+
+### Eigenes Epic für Refactoring
+Für Refactoring wird kein eigenes Epic angehelt, da es sich dabei nicht um eine User Story handelt. Alle Refactoring Issues werden vom Team angelegt und keinem Epic zugeordnet.
+
+### Kleine Änderungen besprechen
+Kleine Ändeurngen (Upates, etc.) können vom Teams selbstständig als Issues angelegt und bearbeitet werden.
+
+### Mit dem Tag System anfangen
+Da die bisherigen Aufgaben des Sprints relativ schnell abgearbeitet werden konnten, wird mit der Konzeption und Implementierung des Tags Systems begonnen.
