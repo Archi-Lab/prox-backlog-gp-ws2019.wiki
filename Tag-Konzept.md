@@ -14,7 +14,7 @@ Für die Auslagerung des Tag Systems sprechen mehrere Gründe:
 ### Datenbankarchitektur
 Folgende Grafik zeigt die Datenbankansicht des Tag Services. 
 
-![Tag Service](images/Prox_Tag_Service.png)
+![Tag Service](images/Prox_Tag_Service.PNG)
 
 #### Tabelle: Tag_Parent
 Tag Parent ist das Objekt (Entity), welchem Tags zugeordnet werden sollen. Dies könnten z.B. Projekte oder Dozenten sein. Die Unterscheidung in Typen (Projekt, Dozent) dient dazu, um anhand dessen bessere Vorschläge zu unterbreiten.
