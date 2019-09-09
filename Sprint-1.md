@@ -1,4 +1,7 @@
 Zeitraum: 02.09.2019 bis 11.09.2019
+  
+   
+* **todo: Roter Faden: Worum geht es in dem Sprint?**
 
 # Epics/Issues
 Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
