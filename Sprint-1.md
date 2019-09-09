@@ -5,7 +5,7 @@ Zeitraum: 02.09.2019 bis 11.09.2019
 ## Ziel des Sprints 
 Das Ziel dieses Sprints bestand nach Abstimmung im Sprint Planning darin, dem Benutzer eine bessere Usability im Umgang mit Projekten zu bieten.    
 Dazu sollten beim Anlegen von Projekten nicht mehr alle Studengänge und Module angezeigt werden, sondern diese einzeln hinzugefügt werden können. Zusätzlich wurde jedem Modul ein Projekttyp (PP, BA, MA, Undefined (für Vorlesungen)) zugeordnet, für eine einheitliche Benennung. Dazu war es notwendig sowohl den Editor als auch die Projektübersicht und Projektansicht anzupassen.   
-   
+
 Zusätzlich wurde während der Vorstellung des Zwischenstandes beschlossen, ein MVP Tag System für Projekte in den Sprint aufzunehmen. Dazu sollen im Projekteditor jedem Projekt Tags zugeordnet werden (wie in Wordpress) können, welche anschließend in der Projektübersicht und Projektansicht dargestellt werden.
 
 ## Epics/Issues
@@ -67,13 +67,13 @@ Die Zeichenbegrenzung für Description, Short Description und Requirements soll 
 ##### **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   
 ##### **Issue:** [Neue Felder Voraussetzung und Projektbeschreibung](https://github.com/archi-lab/prox-project-service/issues/22)   
 ##### **Issue:** [Alte Daten migrieren](https://github.com/archi-lab/prox-project-service/issues/23)  
-    
+
 Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die Kurzbeschreibung und zusätzlich sollten eine Projektbeschreibung und optionale Vorraussetzungen hinzugefügt werden. Zusätzlich dazu sollten die bisherigen Daten erhalten bleiben und mittels Datenbankmigration auf das neue Schema übertragen werden.    
      
 **Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert. 
-   
+
 ##### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)   
-  
+
 
 ### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
 #### Web Client
@@ -92,16 +92,16 @@ Die Projektinformationen in der Projektliste und in den Projektdetails sollten u
 Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
 
 **Ergebnis:** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
-   
+
 ##### **Issue:** [Regelmäßig Module von Hops laden](https://github.com/archi-lab/prox-module-service/issues/9)   
-   
+
 Der Module Service soll nicht nur beim Start Module vom Hops laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen.      
 
 **Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module aus dem Hops in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Module Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Beide Zeiten können in den Application Properties eingestellt werden. 
 
 #### Project Service
 ##### **Issue:** [Regelmäßig Module updaten](https://github.com/Archi-Lab/prox-project-service/issues/25)   
-   
+
 Der Project Service soll nicht nur beim Start Module vom Mode Service laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen. Zusätzlich soll die Abhängigkeit zum Modul Service aufgelöst werden, dass dieser immer zuerst gestartet werden muss.     
 
 **Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module vom Module Service in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Project Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Zusätzlich gibt es eine Zeit (inital delay), um die erste Abfrage zu verzögern. Alle Zeiten können in den Application Properties eingestellt werden. 
@@ -112,10 +112,28 @@ Der Project Service soll nicht nur beim Start Module vom Mode Service laden, son
 ##### **Issue:** [Tag Konzept ausarbeiten und dokumentieren](https://github.com/archi-lab/prox-project-service/issues/28)
 
 Zur Einführung des Tag Systems sollte ein Konzept entwickelt werden.   
-   
+
 **Ergebnis:**  [Tag Konzept](Tag-Konzept)
 
 ##### **Issue:** [Tag Entity anlegen, in Datenbank hinzufügen und mit Projekt verknüpfen](https://github.com/archi-lab/prox-project-service/issues/29)
+
+Die Entity Tag soll angelegt werden. Diese besitzt eine ID und einen Namen. Der Name hat eine Längenbegrenzung von 40 Zeichen. Tags sind immer kleingeschrieben.
+In der Entity Project soll eine Liste aller zugehörigen Tags erstellt werden.  
+Die Datenbank muss an das neue Model angepasst werden.
+
+**Issue:** [tag repository und such-funktionen anlegen](https://github.com/archi-lab/prox-project-service/issues/32)
+
+Es muss ein Repository angelegt werden für die Tag Entity. Dieses soll mit Suchfunktionen bezüglich Tagnamen angereichert werden.
+
+**Ergebnis:** [Ressourcen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#ressource-tag)
+
+##### **Issue:** [keycloack permissions anpassen](https://github.com/archi-lab/prox-project-service/issues/31)
+
+Es muss geregelt werden, welche Permissions für Tags gelten sollen. Jeder darf ein "Get" ausführen. Professoren dürfen alles.
+
+**Ergebnis:** [Berechtigungen](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen)
+
+
 ##### **Issue:** [Tag-Häufigkeitsverteilung anlegen und automatisch aktualisieren](https://github.com/archi-lab/prox-project-service/issues/30)
 
 Die Tags sollen dem Project Service hinzugefügt werden.
@@ -129,7 +147,7 @@ Die Tags sollen dem Project Service hinzugefügt werden.
 ##### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
 
 ##### **Issue:** [Projekt-Tag in der Übersicht und Detailseite anzeigen](https://github.com/archi-lab/prox-web-client/issues/54)
-   
+
 
 #### API Gateway
 
