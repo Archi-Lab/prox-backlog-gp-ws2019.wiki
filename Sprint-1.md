@@ -1,3 +1,5 @@
+# Sprint 1 - Projekt Usability und Tags
+
 Zeitraum: 02.09.2019 bis 11.09.2019
   
 Das Ziel dieses Sprints bestand nach Abstimmung im Sprint Planning darin, dem Benutzer eine bessere Usability im Umgang mit Projekten zu bieten.    
