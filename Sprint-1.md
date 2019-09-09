@@ -107,3 +107,33 @@ Der Project Service soll nicht nur beim Start Module vom Mode Service laden, son
 **Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module vom Module Service in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Project Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Zusätzlich gibt es eine Zeit (inital delay), um die erste Abfrage zu verzögern. Alle Zeiten können in den Application Properties eingestellt werden. 
 
 ### Epic 4: [Tag-Editor](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
+
+#### Project Service
+##### **Issue:** [Tag Konzept ausarbeiten und dokumentieren](https://github.com/archi-lab/prox-project-service/issues/28)
+
+Zur Einführung des Tag Systems sollte ein Konzept entwickelt werden.   
+   
+**Ergebnis:**  [Tag Konzept](Tag-Konzept)
+
+##### **Issue:** [Tag Entity anlegen, in Datenbank hinzufügen und mit Projekt verknüpfen](https://github.com/archi-lab/prox-project-service/issues/29)
+##### **Issue:** [Tag-Häufigkeitsverteilung anlegen und automatisch aktualisieren](https://github.com/archi-lab/prox-project-service/issues/30)
+
+Die Tags sollen dem Project Service hinzugefügt werden.
+
+**Ergebnis:**  [Tag System im Project Service](https://github.com/Archi-Lab/prox-project-service/wiki/Tag-System).
+
+
+
+
+#### Web Client
+##### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
+
+##### **Issue:** [Projekt-Tag in der Übersicht und Detailseite anzeigen](https://github.com/archi-lab/prox-web-client/issues/54)
+   
+
+#### API Gateway
+
+##### **Issue:** [Tag Routen und Weiterleitung konfigurieren](https://github.com/archi-lab/prox-api-gateway/issues/3)
+
+
+
