@@ -2,7 +2,8 @@ Zeitraum: 02.09.2019 bis 11.09.2019
   
 Das Ziel dieses Sprints bestand nach Abstimmung im Sprint Planning darin, dem Benutzer eine bessere Usability im Umgang mit Projekten zu bieten.    
 Dazu sollten beim Anlegen von Projekten nicht mehr alle Studengänge und Module angezeigt werden, sondern diese einzeln hinzugefügt werden können. Zusätzlich wurde jedem Modul ein Projekttyp (PP, BA, MA, Undefined (für Vorlesungen)) zugeordnet, für eine einheitliche Benennung. Dazu war es notwendig sowohl den Editor als auch die Projektübersicht und Projektansicht anzupassen.   
-Zusätzlich wurde während der Vorstellung des Zwischenstandes beschlossen, ein MVP Tag System für Projekte in den Sprint aufzunehmen.
+   
+Zusätzlich wurde während der Vorstellung des Zwischenstandes beschlossen, ein MVP Tag System für Projekte in den Sprint aufzunehmen. Dazu sollen im Projekteditor jedem Projekt Tags zugeordnet werden (wie in Wordpress) können, welche anschließend in der Projektübersicht und Projektansicht dargestellt werden.
 
 # Epics/Issues
 Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
