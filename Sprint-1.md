@@ -45,6 +45,9 @@ Die Datenstrukturen wurden im module-service geändert. Der project-service muss
 **Ergebnis:** Der project-service filtert die importierten Daten des module-services nach den Projekttypen PP BA MA und speichert nur diese ab, welche die relevanten Typen besitzt.
 
 ##### **Issue:** [Anzahl der Zeichen für Projektsbeschreibung, etc. auf 10.000 setzen](https://github.com/Archi-Lab/prox-project-service/issues/26)   
+Die Zeichenbegrenzung für Description, Short Description und Requirements soll auf 10.000 Zeichen gesetzt werden.
+
+**Ergebnis:** Das statische Feld MAX_LENGTH wurde in den drei Klassen auf 10.000 gesetzt, um die Validierung im Code auszuführen. Zusätzlich wurden mittels eines Migration Skripts (V5__maxLength) die Spalten der Datenbank erweitert.
 
 ##### **Issue:** [Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten => Recherche](https://github.com/Archi-Lab/prox-project-service/issues/27)     
 
