@@ -9,8 +9,8 @@ Dazu sollten beim Anlegen von Projekten nicht mehr alle Studengänge und Module 
 Zusätzlich wurde während der Vorstellung des Zwischenstandes beschlossen, ein MVP Tag System für Projekte in den Sprint aufzunehmen. Dazu sollen im Projekteditor jedem Projekt Tags zugeordnet werden (wie in Wordpress) können, welche anschließend in der Projektübersicht und Projektansicht dargestellt werden.
 
 ## Epics/Issues
-Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 1 aufgelistet. Für jede Aufgabe wird zuerst die Aufgabenstellung kurz erläutert. Anschließend folgt die Umsetzung und am Ende wird das Ergebnis kurz zusammengefasst.   
-Die Umsetzung von kleinen Aufgaben, deren Umsetzung keine große Beschreibung benötigt, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten.   
+Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 1 aufgelistet, erläutert und deren Ergebnisse vorgestellt.
+Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meißt in einem Text behandelt.   
 
 ### Epic 1: [Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
 #### Web Client
