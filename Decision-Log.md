@@ -4,12 +4,13 @@
 Es soll eine zusätzliche Möglichkeit geben, alle Studiengänge/Module auszuwählen.
 
 ### Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten
+Es gibt Probleme bei dem Ausführen von SQL Migration Skripten, da für die Tests H2 und für die Produktions Postgres verwendet wird und diese standardmäßig unterschiedliche Syntax verweden.
 Weitere Recherche notwendig und mit Julian besprechen.   
    
 **Ergebnis:** [Sprint 1: H2 Syntax](Sprint-1#issue-unterschiedliche-syntax-von-h2-und-postgres-f%C3%BChrt-zu-konflikten--recherche)
 
 ### Anzahl der Zeichen für Projektsbeschreibung, etc.
-Für alle strings wird eine Maximallänge von 10.000 Zeichen eingestellt, um jeden "normalen" Inhalt speichern zu können.   
+Für alle Strings wird eine Maximallänge von 10.000 Zeichen eingestellt, um jeden "normalen" Inhalt speichern zu können.   
    
 **Ergebnis:** [Sprint 1: Projekt Zeichnbegrenzung](Sprint-1#issue-anzahl-der-zeichen-f%C3%BCr-projektsbeschreibung-etc-auf-10000-setzen)
 
