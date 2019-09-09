@@ -153,5 +153,7 @@ Die Tags sollen dem Project Service hinzugefügt werden.
 
 ##### **Issue:** [Tag Routen und Weiterleitung konfigurieren](https://github.com/archi-lab/prox-api-gateway/issues/3)
 
+Es müssen neue Routen definiert werden für das Tag Repository im project-service.
+Diese lauten: /projectTags/  und /profiles/projectTags/
 
-
+**Ergebnis:**  [Routen](https://github.com/Archi-Lab/prox-api-gateway/blob/master/src/main/resources/application.yml).
