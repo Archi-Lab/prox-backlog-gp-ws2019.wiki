@@ -1,5 +1,3 @@
-# Tag Konzept
-
 ## Sprint 1 - Im Project Service integriert
 
 Aufgabe des ersten Sprints war die Implementierung eines Tag Systems als MVP. Dieses Konzept und Implementierungsdetails können im [Wiki des Project Services nachhgelesen werden](https://github.com/Archi-Lab/prox-project-service/wiki/Tag-System).
