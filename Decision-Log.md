@@ -19,3 +19,5 @@ Kleine Ändeurngen (Upates, etc.) können vom Teams selbstständig als Issues an
 
 ### Mit dem Tag System anfangen
 Da die bisherigen Aufgaben des Sprints relativ schnell abgearbeitet werden konnten, wird mit der Konzeption und Implementierung des Tags Systems begonnen.
+
+Ergebnis: [Sprint 1: Tag System](Sprint-1#epic-4-tag-editor)
