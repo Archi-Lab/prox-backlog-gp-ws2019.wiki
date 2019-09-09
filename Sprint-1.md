@@ -121,7 +121,7 @@ Die Entity Tag soll angelegt werden. Diese besitzt eine ID und einen Namen. Der 
 In der Entity Project soll eine Liste aller zugehörigen Tags erstellt werden.  
 Die Datenbank muss an das neue Model angepasst werden.
 
-**Issue:** [tag repository und such-funktionen anlegen](https://github.com/archi-lab/prox-project-service/issues/32)
+##### **Issue:** [tag repository und such-funktionen anlegen](https://github.com/archi-lab/prox-project-service/issues/32)
 
 Es muss ein Repository angelegt werden für die Tag Entity. Dieses soll mit Suchfunktionen bezüglich Tagnamen angereichert werden.
 
@@ -154,6 +154,6 @@ Die Tags sollen dem Project Service hinzugefügt werden.
 ##### **Issue:** [Tag Routen und Weiterleitung konfigurieren](https://github.com/archi-lab/prox-api-gateway/issues/3)
 
 Es müssen neue Routen definiert werden für das Tag Repository im project-service.
-Diese lauten: /projectTags/  und /profiles/projectTags/
+Diese lauten: /tags/  und /profiles/tags/
 
 **Ergebnis:**  [Routen](https://github.com/Archi-Lab/prox-api-gateway/blob/master/src/main/resources/application.yml).
