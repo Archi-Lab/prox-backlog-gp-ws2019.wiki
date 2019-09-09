@@ -23,7 +23,7 @@ Module sollen nach Projekttyp gefiltert werden können. Es gibt dabei die Typen 
 
 Jedem Modul soll ein Projekttyp zugeordnet werden. Unterschieden wird zwischen PP, BA, MA und Modulen ohne Projekttyp (Undefined)
 
-**Ergebnis** [Projekttypen in Modulen](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+**Ergebnis:** [Projekttypen in Modulen](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
 
 **Issue:** [API des Module Service anpassen](https://github.com/archi-lab/prox-module-service/issues/5)    
 
