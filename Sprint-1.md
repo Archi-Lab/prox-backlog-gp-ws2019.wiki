@@ -155,5 +155,18 @@ Die Tags sollen dem Project Service hinzugefügt werden.
 
 Es müssen neue Routen definiert werden für das Tag Repository im project-service.
 Diese lauten: /tags/  und /profiles/tags/
+Die Routen werden zum project-service weitergeleitet.
 
 **Ergebnis:**  [Routen](https://github.com/Archi-Lab/prox-api-gateway/blob/master/src/main/resources/application.yml).
+
+
+
+
+
+### Allgemeine Issues
+
+##### **Issue:** [Dokumentationsstruktur anpassen in den Service wikis für Ressourcen und Berechtigungen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/7)
+
+Überarbeitung der Wiki Struktur von den Service wikis. Das Konzept wurde leicht geändert. Informationen zu Constraints der Felder wurden hinzugefügt. Neue Ressource Tag wurde hinzugefügt, sowie weitere allgemeine Aufbereitungen der Präsentation. Zusätzlich wurden die Zugriffsberechtigungne der Routen angepasst.
+
+**Ergebnis:**  [Ressourcen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen) [Berechtigungen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen)    [Ressourcen module-service](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen)
