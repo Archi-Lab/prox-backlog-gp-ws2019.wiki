@@ -121,6 +121,8 @@ Die Entity Tag soll angelegt werden. Diese besitzt eine ID und einen Namen. Der 
 In der Entity Project soll eine Liste aller zugehörigen Tags erstellt werden.  
 Die Datenbank muss an das neue Model angepasst werden.
 
+**Ergebnis:** [Ressourcen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#ressource-tag)
+
 ##### **Issue:** [tag repository und such-funktionen anlegen](https://github.com/archi-lab/prox-project-service/issues/32)
 
 Es muss ein Repository angelegt werden für die Tag Entity. Dieses soll mit Suchfunktionen bezüglich Tagnamen angereichert werden.
