@@ -79,11 +79,17 @@ Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die K
 #### Web Client
 ##### **Issue:** [Darstellung der neuen Felder in der Übersicht](https://github.com/archi-lab/prox-web-client/issues/50)   
 ##### **Issue:** [Darstellung der neuen Felder in den Projektdetails](https://github.com/archi-lab/prox-web-client/issues/51)   
-##### **Issue:** [Anpassung der Suche (URL)](https://github.com/archi-lab/prox-web-client/issues/49)   
+ 
 
 Die Projektinformationen in der Projektliste und in den Projektdetails sollten um zusätzliche Felder erweitert und überarbeitet werden. In der Projektliste sollte anstelle der Beschreibung nur eine kurze Beschreibung angezeigt werden. In den Projektdetails sollte anschließend die lange Beschreibung, sowie die Voraussetzungen zur Teilnahme an dem Projekt, angezeigt werden.
 
 **Ergebnis:** Das Feld description wurde in der project list durch shortDescription ersetzt. Die project details wurden um die Felder shortDescription und requirement erweitert.
+
+##### **Issue:** [Anpassung der Suche (URL)](https://github.com/archi-lab/prox-web-client/issues/49)  
+   
+Die Suche sollte verbessert werden. Dabei soll in einer Textbox nach Dozenten, Title und Tags gesucht werden.
+
+**Ergebnis:** Im Web Client gibt es nur noch eine TextBox. Für die Suche wird der Suchtext in einzelne Wörter zerlegt und jedes Projekt nach Relevanz für diese Suche bewertet. Wenn z. B. eines der Wörter dem Namen des Dozenten entspricht, werden zehn Punkte vergeben, für jeden Tag drei und für jedes Wort im Titel ein Punkt. Am Ende werden alle Projekte mit mehr als 0 Punkten nach absteigender Relevanz sortiert ausgegeben.
 
 ## Sonstiges
 #### Module Service
