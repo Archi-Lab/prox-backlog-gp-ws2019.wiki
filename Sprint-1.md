@@ -54,9 +54,6 @@ Die Zeichenbegrenzung für Description, Short Description und Requirements soll 
 
 **Ergebnis:** Das statische Feld MAX_LENGTH wurde in den drei Klassen auf 10.000 gesetzt, um die Validierung im Code auszuführen. Zusätzlich wurden mittels eines Migration Skripts (V5__maxLength) die Spalten der Datenbank erweitert.
 
-##### **Issue:** [Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten => Recherche](https://github.com/Archi-Lab/prox-project-service/issues/27)     
-
-
 
 
 ### Epic 2: [Erweiterter Projekteditor](https://github.com/Archi-Lab/prox-backlog-ws19/issues/2)
@@ -90,27 +87,6 @@ Die Projektinformationen in der Projektliste und in den Projektdetails sollten u
 Die Suche sollte verbessert werden. Dabei soll in einer Textbox nach Dozenten, Title und Tags gesucht werden.
 
 **Ergebnis:** Im Web Client gibt es nur noch eine TextBox. Für die Suche wird der Suchtext in einzelne Wörter zerlegt und jedes Projekt nach Relevanz für diese Suche bewertet. Wenn z. B. eines der Wörter dem Namen des Dozenten entspricht, werden zehn Punkte vergeben, für jeden Tag drei und für jedes Wort im Titel ein Punkt. Am Ende werden alle Projekte mit mehr als 0 Punkten nach absteigender Relevanz sortiert ausgegeben.
-
-## Sonstiges
-#### Module Service
-##### **Issue:** [Import der Module optimieren](https://github.com/Archi-Lab/prox-module-service/issues/8)   
-
-Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
-
-**Ergebnis:** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
-
-##### **Issue:** [Regelmäßig Module von Hops laden](https://github.com/archi-lab/prox-module-service/issues/9)   
-
-Der Module Service soll nicht nur beim Start Module vom Hops laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen.      
-
-**Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module aus dem Hops in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Module Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Beide Zeiten können in den Application Properties eingestellt werden. 
-
-#### Project Service
-##### **Issue:** [Regelmäßig Module updaten](https://github.com/Archi-Lab/prox-project-service/issues/25)   
-
-Der Project Service soll nicht nur beim Start Module vom Mode Service laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen. Zusätzlich soll die Abhängigkeit zum Modul Service aufgelöst werden, dass dieser immer zuerst gestartet werden muss.     
-
-**Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module vom Module Service in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Project Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Zusätzlich gibt es eine Zeit (inital delay), um die erste Abfrage zu verzögern. Alle Zeiten können in den Application Properties eingestellt werden. 
 
 ### Epic 4: [Tag-Editor](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
 
@@ -174,10 +150,38 @@ Die Routen werden zum project-service weitergeleitet.
 
 
 
-### Allgemeine Issues
+## Sonstiges
+#### Module Service
+##### **Issue:** [Import der Module optimieren](https://github.com/Archi-Lab/prox-module-service/issues/8)   
 
-##### **Issue:** [Dokumentationsstruktur anpassen in den Service wikis für Ressourcen und Berechtigungen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/7)
+Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
+
+**Ergebnis:** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
+
+##### **Issue:** [Regelmäßig Module von Hops laden](https://github.com/archi-lab/prox-module-service/issues/9)   
+
+Der Module Service soll nicht nur beim Start Module vom Hops laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen.      
+
+**Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module aus dem Hops in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Module Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Beide Zeiten können in den Application Properties eingestellt werden. 
+
+#### Project Service
+##### **Issue:** [Regelmäßig Module updaten](https://github.com/Archi-Lab/prox-project-service/issues/25)   
+
+Der Project Service soll nicht nur beim Start Module vom Mode Service laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen. Zusätzlich soll die Abhängigkeit zum Modul Service aufgelöst werden, dass dieser immer zuerst gestartet werden muss.     
+
+**Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module vom Module Service in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Project Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Zusätzlich gibt es eine Zeit (inital delay), um die erste Abfrage zu verzögern. Alle Zeiten können in den Application Properties eingestellt werden. 
+
+##### **Issue:** [Dokumentationsstruktur anpassen in den Service Wikis für Ressourcen und Berechtigungen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/7)
 
 Überarbeitung der Wiki Struktur von den Service wikis. Das Konzept wurde leicht geändert. Informationen zu Constraints der Felder wurden hinzugefügt. Neue Ressource Tag wurde hinzugefügt, sowie weitere allgemeine Aufbereitungen der Präsentation. Zusätzlich wurden die Zugriffsberechtigungne der Routen angepasst.
 
-**Ergebnis:**  [Ressourcen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen) [Berechtigungen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen)    [Ressourcen module-service](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen)
+**Ergebnis:**  [Ressourcen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen), [Berechtigungen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen),    [Ressourcen module-service](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen)
+
+##### **Issue:** [Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten => Recherche](https://github.com/Archi-Lab/prox-project-service/issues/27)     
+   
+Die Syntax von H2 und Postgres unterscheidet sich. Zum Beispiel erwartet H2 die Syntax "rename col_1 to col_2", während die Syntax für Postgres "rename column col_1 to col_2" lautet.   
+Dieses Problem tritt bei der Ausführung von Migration Skripten mittels Flyway auf, da für die Tests H2 verwendet wird und für die Produktion Postgres.
+
+**Ergebnis:** H2 bietet zwar die Möglichkeit mittels Definition eines Modes die Postgres Syntax zu übernehmen. H2 akzeptiert dabei aber nur die Syntax und verwaltet nicht die Meta Tabellen (z. B. PG_Class) und kann daher nicht in Verbindung mit Flyway verwendet werden.   
+Abschließend wurde beschlossen, Flyway für die Tests zu deaktivieren und die H2 Datenbank mittels create-drop immer neu zu erstellen.
+ 
