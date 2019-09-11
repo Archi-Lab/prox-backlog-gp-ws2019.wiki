@@ -60,6 +60,8 @@ Die Zeichenbegrenzung für Description, Short Description und Requirements soll 
 #### Web Client
 ##### **Issue:** [Layout um neue Felder erweitern](https://github.com/archi-lab/prox-web-client/issues/48)   
 ##### **Issue:** [Project Model anpassen](https://github.com/archi-lab/prox-web-client/issues/52)   
+##### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)   
+
 #### Project Service
 ##### **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   
 ##### **Issue:** [Neue Felder Voraussetzung und Projektbeschreibung](https://github.com/archi-lab/prox-project-service/issues/22)   
@@ -76,7 +78,6 @@ Hierzu wurde auch eine Datenbankmigration durchgeführt. Migrationsskript: V8.
 
 
 
-##### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)   
 
 
 ### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
