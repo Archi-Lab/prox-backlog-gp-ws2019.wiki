@@ -69,6 +69,13 @@ Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die K
      
 **Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert. 
 
+##### **Issue:** [bi direktional verlinkung  modules study course  ](https://github.com/Archi-Lab/prox-project-service/issues/33)   
+
+Es wurde eine bi-direktionale Beziehung zwishcen Modulen und StudyCourses erzeugt (One to Many). Die Verlinkung existiert in beiden Entitäten, damit über die Rest API ein Direktzugriff von Modulen auf StudyCourses möglich ist.
+Hierzu wurde auch eine Datenbankmigration durchgeführt. Migrationsskript: V8.
+
+
+
 ##### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)   
 
 
