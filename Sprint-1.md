@@ -156,6 +156,9 @@ Die Tags sollen dem Project Service hinzugefügt werden.
 
 ##### **Issue:** [Projekt-Tag in der Übersicht und Detailseite anzeigen](https://github.com/archi-lab/prox-web-client/issues/54)
 
+Die Projektübersicht, sowie die Projektdetailseite sollte um einen Bereich erweitert werden, in dem die Tags angezeigt werden.
+
+**Ergebniss:** Die Tags werden jetzt im unteren Bereich eines Projekts in Chips ([Siehe "Chips | Angular Material"](https://material.angular.io/components/chips/overview)) dargestellt.
 
 #### API Gateway
 
