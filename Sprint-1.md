@@ -79,11 +79,11 @@ Dozenten sollen die Möglichkeit haben, beim Bearbeiten des Projektes Kurzbeschr
 ____
 
 #### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)  
+Um beim Bearbeiten von Projekten die Auswahl der Studiengänge zu vereinfachen, soll es eine Möglichkeit geben, alle Module eines Studienganges auszuwählen.
 ```diff
-- Beschreibung TBD
-- Verlinkung setzen
+- TBD: Ergebnis - Verlinkung setzen (Falls wir das in Sprint 2 schaffen)
 ```
-**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()
+**Ergebnis:** In Sprint 2 übernommen als optional
 ____
 
 #### **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   

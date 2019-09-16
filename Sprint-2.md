@@ -11,39 +11,126 @@ Zusätzlich sollten Projekte in der Projektübersicht kompakter und effizienter 
 Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 2 aufgelistet, erläutert und deren Ergebnisse vorgestellt.
 Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meißt in einem Text behandelt.   
 
-### Epic 1: [Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
+
+### Epic 1: [Tag Recommendations](https://github.com/archi-lab/prox-backlog-ws19/issues/8)
+```diff
+- TBD: Beschreibung des Epics
+```  
+____
+#### **Issue:** [Tag Service (+repo) anlegen](https://github.com/archi-lab/prox-backlog-ws19/issues/14)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
+#### **Issue:** [Tag Konzept (neuer Service?) ausarbeiten](https://github.com/archi-lab/prox-backlog-ws19/issues/15)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
 ____
 
-#### **Issue:** [Im Editor Auswahlmöglichkeit für Projekttyp anpassen](https://github.com/archi-lab/prox-web-client/issues/46)   
-
-<span style="color:red">Beschreibung TBD</span>   
-**Ergebnis** <span style="color:red">TBD</span>
+### Epic 2: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
+```diff
+- TBD: Beschreibung des Epics
+```  
+____
+#### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
+```diff
+- TBD: Beschreibung
+- TBD: Was musste nach Sprint 1 noch gemacht werden
+- TBD: Verlinkung setzen
+- TBD: Ergebnis
+```  
+**Ergebnis:**
 ____
 
+### Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
+```diff
+- TBD: Beschreibung des Epics
+```  
+____
+#### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
 
+### Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
+```diff
+- TBD: Beschreibung des Epics
+```  
+____
+#### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
+#### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
+
+#### **Issue:** [Paging bei vielen verfügbaren Projekten in Übersicht und Suche](https://github.com/archi-lab/prox-web-client/issues/61)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
+
+#### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
 
 ### Sonstiges (ohne Epic)
+Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
+____
 
 #### Bug [Beim bearbeiten eines Projektes Modulkacheln wiederherstellen](https://github.com/archi-lab/prox-web-client/issues/56)
-<span style="color:red">Beschreibung TBD</span>   
-**Ergebnis** <span style="color:red">TBD</span>
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
 
 #### Bug [Label-Farben für "verfügbar", "laufend" und "abgeschlossen" sollten sich unterscheiden](https://github.com/archi-lab/prox-web-client/issues/43)
-<span style="color:red">Beschreibung TBD</span>   
-**Ergebnis** <span style="color:red">TBD</span>
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
 
-#### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung](https://github.com/archi-lab/prox-project-service/issues/35)
-<span style="color:red">Beschreibung TBD</span>   
-**Ergebnis** <span style="color:red">TBD</span>
+#### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Project Service)](https://github.com/archi-lab/prox-project-service/issues/35)
+#### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Web Client)](https://github.com/archi-lab/prox-web-client/issues/58)
 
-#### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung](https://github.com/archi-lab/prox-web-client/issues/58)
-<span style="color:red">Beschreibung TBD</span>   
-**Ergebnis** <span style="color:red">TBD</span>
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
 
 
-### Übernommen von [Sprint 1](Sprint-1):
-
-##### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
-<span style="color:red">Beschreibung TBD</span>   
-**Ergebnis** <span style="color:red">TBD</span>
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```  
+**Ergebnis:**
+____
 
