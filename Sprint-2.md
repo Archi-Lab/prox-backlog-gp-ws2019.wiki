@@ -66,21 +66,17 @@ ____
 ```
 ____
 #### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
+Im Project-Service sollen Testdaten erzeugt werden, mit denen das System im Bezug auf große Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
 ```diff
-Im project-service sollen Testdaten erzeugt werdne, mit denen das system in Bezug zu großen Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
 - TBD: Ergebnis
 ```
-**Ergebnis:**
-
-Im project-service gibt es eine Funktion zur Erzeugung von den Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
+**Ergebnis:** Im Project-Service gibt es eine Funktion zur Erzeugung von den Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
 
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-**Ergebnis:**
+Um die Migrationsskripte zu testen sollte ein Backup der Produktionsumgebung eingespielt und alle Migrationsskripte ausgeführt werden. Dadurch soll sichergestellt werden, dass alle Daten erhalten bleiben und die Skripte fehlerfrei ausgeführt werden.   
+   
+**Ergebnis:** Das Backup wurde lokal wiederhergestellt und die Migrationen beim Start des Project Service automatisch von Flyway ausgeführt. Dabei ist alles fehlerfrei durchgelaufen und die Projekte werden noch immer korrekt dargestellt.
 ____
 
 #### **Issue:** [Paging bei vielen verfügbaren Projekten in Übersicht und Suche](https://github.com/archi-lab/prox-web-client/issues/61)
