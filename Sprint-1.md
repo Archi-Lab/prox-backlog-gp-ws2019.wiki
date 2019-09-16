@@ -12,186 +12,214 @@ Zusätzlich wurde während der Vorstellung des Zwischenstandes beschlossen, ein 
 Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 1 aufgelistet, erläutert und deren Ergebnisse vorgestellt.
 Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meißt in einem Text behandelt.   
 
-### Epic 1: [Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
-#### Web Client
-##### **Issue:** [Im Editor Auswahlmöglichkeit für Projekttyp anpassen](https://github.com/archi-lab/prox-web-client/issues/46)   
-##### **Issue:** [Im Editor Auswahlmöglichkeit für Studiengang anpassen](https://github.com/archi-lab/prox-web-client/issues/47)
+### **Epic 1:** [Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
+
+Die Auswahlmöglichkeit des Studengangs/Moduls beim Bearbeiten von Projekten soll verbessert werden.
+____
+#### **Issue:** [Im Editor Auswahlmöglichkeit für Projekttyp anpassen](https://github.com/archi-lab/prox-web-client/issues/46)   
+#### **Issue:** [Im Editor Auswahlmöglichkeit für Studiengang anpassen](https://github.com/archi-lab/prox-web-client/issues/47)
+
+Im Prox MVP wurden beim Bearbeiten von Projekten alle Studiengänge und Module (Projekttypen) angezeigt. Um diese Auswahl zu vereinfachen sollte das diese Auswahl neu gestaltet werden.
+
 **Ergebnis** [Redesign der Modulauswahl](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen#redesign-der-modulauswahl-zur-verbesserung-der-usability)
-   
-#### Module Service
-##### **Issue:** [Neue Filtermethode nach Modultyp](https://github.com/archi-lab/prox-module-service/issues/7)   
+____
+
+#### **Issue:** [Neue Filtermethode nach Modultyp](https://github.com/archi-lab/prox-module-service/issues/7)   
 
 Module sollen nach Projekttyp gefiltert werden können. Es gibt dabei die Typen PP, BA und MA
 
 **Ergebnis** [Filter nach Projekttyp](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+____
 
-##### **Issue:** [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)   
-##### **Issue:** [Abbildung von Projekttypen (unterstützt: PP, BA, MA)](https://github.com/archi-lab/prox-module-service/issues/4)   
+#### **Issue:** [Beziehung Studiengang - Projekttyp abbilden](https://github.com/archi-lab/prox-module-service/issues/6)   
+#### **Issue:** [Abbildung von Projekttypen (unterstützt: PP, BA, MA)](https://github.com/archi-lab/prox-module-service/issues/4)   
 
 Jedem Modul soll ein Projekttyp zugeordnet werden. Unterschieden wird zwischen PP, BA, MA und Modulen ohne Projekttyp (Undefined)
 
 **Ergebnis:** [Projekttypen in Modulen](https://github.com/Archi-Lab/prox-module-service/wiki/Projekttypen-in-Modulen)   
+____
 
-##### **Issue:** [API des Module Service anpassen](https://github.com/archi-lab/prox-module-service/issues/5)    
+#### **Issue:** [API des Module Service anpassen](https://github.com/archi-lab/prox-module-service/issues/5)    
 
 Die API des Module Service sollte an die neuen Prjekttypen angepasst werden.
 
 **Ergebnis** Die API wird von spring automatisch angepasst.
+____
 
-#### Project Service  
-##### **Issue:** [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)  
+#### **Issue:** [Zuordnung Projekttyp / Studiengang zu Projekt anpassen](https://github.com/archi-lab/prox-project-service/issues/19)  
 
 Die Datenstrukturen im project-service müssen an die neuen Datenstrukturen im module-service angepasst werden. Es soll der Projekttype unterstützt werden. Dieser soll in Beziehung zum Studiengang stehen.
 
 **Ergebnis:** Es wurde das Enum Projettype angelegt, welches die Werte PP, BA und MA besitzt. Die Modulklasse hat dieses Enum als Feld bekommen, indem der Projekttype des Moduls festgehalten ist. Der Type wird beim import der Daten aus dem module-service gesetzt. 
+____
 
-##### **Issue:** [Import an neue API/Daten-Strukturen anpassen](https://github.com/archi-lab/prox-project-service/issues/24)   
+#### **Issue:** [Import an neue API/Daten-Strukturen anpassen](https://github.com/archi-lab/prox-project-service/issues/24)   
 
 Die Datenstrukturen wurden im module-service geändert. Der project-service muss diese Daten korrekt importieren und in die eigenen Strukturen überführen.
 
 **Ergebnis:** Der project-service filtert die importierten Daten des module-services nach den Projekttypen PP BA MA und speichert nur diese ab, welche die relevanten Typen besitzt.
+____
 
-##### **Issue:** [Anzahl der Zeichen für Projektsbeschreibung, etc. auf 10.000 setzen](https://github.com/Archi-Lab/prox-project-service/issues/26)   
+#### **Issue:** [Anzahl der Zeichen für Projektsbeschreibung, etc. auf 10.000 setzen](https://github.com/Archi-Lab/prox-project-service/issues/26)   
 Die Zeichenbegrenzung für Description, Short Description und Requirements soll auf 10.000 Zeichen gesetzt werden.
 
 **Ergebnis:** Das statische Feld MAX_LENGTH wurde in den drei Klassen auf 10.000 gesetzt, um die Validierung im Code auszuführen. Zusätzlich wurden mittels eines Migration Skripts (V5__maxLength) die Spalten der Datenbank erweitert.
+____
 
 
+### **Epic 2:** [Erweiterter Projekteditor](https://github.com/Archi-Lab/prox-backlog-ws19/issues/2)
+Der Projekteditor soll erweitert werden, um mehr Informationen (Kurzbeschreibung, Teilnahmevoraussetzungen) zum Projekt eingebenzu können.
+____
+#### **Issue:** [Project Model anpassen](https://github.com/archi-lab/prox-web-client/issues/52)   
+#### **Issue:** [Layout um neue Felder erweitern](https://github.com/archi-lab/prox-web-client/issues/48)   
+Dozenten sollen die Möglichkeit haben, beim Bearbeiten des Projektes Kurzbeschreibung und Teilnahmevoraussetzungen eingeben zu können. Dazu muss das Project Model angepasst und die entsprechende Eingabemöglichkeiten geschaffen werden.
 
-### Epic 2: [Erweiterter Projekteditor](https://github.com/Archi-Lab/prox-backlog-ws19/issues/2)
-#### Web Client
-##### **Issue:** [Layout um neue Felder erweitern](https://github.com/archi-lab/prox-web-client/issues/48)   
-##### **Issue:** [Project Model anpassen](https://github.com/archi-lab/prox-web-client/issues/52)   
-##### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)   
+**Ergebnis** Projekt Model erweitert und Textboxen für Kurzbeschreibung und Teilnahmevoraussetzungen hinzugefügt.
 
-#### Project Service
-##### **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   
-##### **Issue:** [Neue Felder Voraussetzung und Projektbeschreibung](https://github.com/archi-lab/prox-project-service/issues/22)   
-##### **Issue:** [Alte Daten migrieren](https://github.com/archi-lab/prox-project-service/issues/23)  
+____
+
+#### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)  
+<span style="color:red">Beschreibung TBD</span>  
+**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()<span style="color:red">TBD: Link setzen</span>  
+____
+
+#### **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   
+#### **Issue:** [Neue Felder Voraussetzung und Projektbeschreibung](https://github.com/archi-lab/prox-project-service/issues/22)   
+#### **Issue:** [Alte Daten migrieren](https://github.com/archi-lab/prox-project-service/issues/23)  
 
 Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die Kurzbeschreibung und zusätzlich sollten eine Projektbeschreibung und optionale Vorraussetzungen hinzugefügt werden. Zusätzlich dazu sollten die bisherigen Daten erhalten bleiben und mittels Datenbankmigration auf das neue Schema übertragen werden.    
      
 **Ergebnis:** ProjectDescription wurde in ProjectShortDescription unbenannt und die beiden Klassen ProjectDescription und ProjectRequirement wurden erstellt und dem Projekt hinzugefügt. Zusätzlich wurden mittels eines SQL Update Skriptes (V1 und V2) die Tabellen der Datenbank aktualisiert und die Daten migriert. 
+____
 
-##### **Issue:** [bi direktional verlinkung  modules study course  ](https://github.com/Archi-Lab/prox-project-service/issues/33)   
+#### **Issue:** [bi direktional verlinkung  modules study course  ](https://github.com/Archi-Lab/prox-project-service/issues/33)   
+<span style="color:red">Beschreibung TBD, Warum war die Verlinkung notwendig</span>  
 
-Es wurde eine bi-direktionale Beziehung zwishcen Modulen und StudyCourses erzeugt (One to Many). Die Verlinkung existiert in beiden Entitäten, damit über die Rest API ein Direktzugriff von Modulen auf StudyCourses möglich ist.
+**Ergebnis:** Es wurde eine bi-direktionale Beziehung zwischen Modulen und StudyCourses erzeugt (One to Many). Die Verlinkung existiert in beiden Entitäten, damit über die Rest API ein Direktzugriff von Modulen auf StudyCourses möglich ist.
 Hierzu wurde auch eine Datenbankmigration durchgeführt. Migrationsskript: V8.
+____
 
 
 
 
-
-### Epic 3: [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
-#### Web Client
-##### **Issue:** [Darstellung der neuen Felder in der Übersicht](https://github.com/archi-lab/prox-web-client/issues/50)   
-##### **Issue:** [Darstellung der neuen Felder in den Projektdetails](https://github.com/archi-lab/prox-web-client/issues/51)   
+### **Epic 3:** [Angepasste Projektübersicht](https://github.com/Archi-Lab/prox-backlog-ws19/issues/3)
+In der Projektübersicht sollen die neuen Informationen (Kurzbeschreibung, Teilnahmevoraussetzungen) angezeigt werden.
+____
+#### **Issue:** [Darstellung der neuen Felder in der Übersicht](https://github.com/archi-lab/prox-web-client/issues/50)   
+#### **Issue:** [Darstellung der neuen Felder in den Projektdetails](https://github.com/archi-lab/prox-web-client/issues/51)   
  
 
 Die Projektinformationen in der Projektliste und in den Projektdetails sollten um zusätzliche Felder erweitert und überarbeitet werden. In der Projektliste sollte anstelle der Beschreibung nur eine kurze Beschreibung angezeigt werden. In den Projektdetails sollte anschließend die lange Beschreibung, sowie die Voraussetzungen zur Teilnahme an dem Projekt, angezeigt werden.
 
 **Ergebnis:** Das Feld description wurde in der project list durch shortDescription ersetzt. Die project details wurden um die Felder shortDescription und requirement erweitert.
+____
 
-##### **Issue:** [Anpassung der Suche (URL)](https://github.com/archi-lab/prox-web-client/issues/49)  
+#### **Issue:** [Anpassung der Suche (URL)](https://github.com/archi-lab/prox-web-client/issues/49)  
    
 Die Suche sollte verbessert werden. Dabei soll in einer Textbox nach Dozenten, Title und Tags gesucht werden.
 
 **Ergebnis:** Im Web Client gibt es nur noch eine TextBox. Für die Suche wird der Suchtext in einzelne Wörter zerlegt und jedes Projekt nach Relevanz für diese Suche bewertet. Wenn z. B. eines der Wörter dem Namen des Dozenten entspricht, werden zehn Punkte vergeben, für jeden Tag drei und für jedes Wort im Titel ein Punkt. Am Ende werden alle Projekte mit mehr als 0 Punkten nach absteigender Relevanz sortiert ausgegeben.
+____
 
-### Epic 4: [Tag-Editor](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
-
-#### Project Service
-##### **Issue:** [Tag Konzept ausarbeiten und dokumentieren](https://github.com/archi-lab/prox-project-service/issues/28)
+### Epic 4: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
+Den Projekten sollte Tags zugeorndet werden können, um das Themengebiet des Projektes einfach darzustellen.
+____
+#### **Issue:** [Tag Konzept ausarbeiten und dokumentieren](https://github.com/archi-lab/prox-project-service/issues/28)
 
 Zur Einführung des Tag Systems sollte ein Konzept entwickelt werden.   
 
 **Ergebnis:**  [Tag Konzept](Tag-Konzept)
+____
 
-##### **Issue:** [Tag Entity anlegen, in Datenbank hinzufügen und mit Projekt verknüpfen](https://github.com/archi-lab/prox-project-service/issues/29)
+#### **Issue:** [Tag Entity anlegen, in Datenbank hinzufügen und mit Projekt verknüpfen](https://github.com/archi-lab/prox-project-service/issues/29)
 
 Die Entity Tag soll angelegt werden. Diese besitzt eine ID und einen Namen. Der Name hat eine Längenbegrenzung von 40 Zeichen. Tags sind immer kleingeschrieben.
 In der Entity Project soll eine Liste aller zugehörigen Tags erstellt werden.  
 Die Datenbank muss an das neue Model angepasst werden.
 
 **Ergebnis:** [Ressourcen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#ressource-tag)
+____
 
-##### **Issue:** [tag repository und such-funktionen anlegen](https://github.com/archi-lab/prox-project-service/issues/32)
+#### **Issue:** [Tag Repository und Suchfunktionen anlegen](https://github.com/archi-lab/prox-project-service/issues/32)
 
 Es muss ein Repository angelegt werden für die Tag Entity. Dieses soll mit Suchfunktionen bezüglich Tagnamen angereichert werden.
 
 **Ergebnis:** [Ressourcen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#ressource-tag)
+____
 
-##### **Issue:** [keycloack permissions anpassen](https://github.com/archi-lab/prox-project-service/issues/31)
+#### **Issue:** [Keycloack Permissions anpassen](https://github.com/archi-lab/prox-project-service/issues/31)
 
 Es muss geregelt werden, welche Permissions für Tags gelten sollen. Jeder darf ein "Get" ausführen. Professoren dürfen alles.
 
 **Ergebnis:** [Berechtigungen](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen)
+____
 
-
-##### **Issue:** [Tag-Häufigkeitsverteilung anlegen und automatisch aktualisieren](https://github.com/archi-lab/prox-project-service/issues/30)
+#### **Issue:** [Tag-Häufigkeitsverteilung anlegen und automatisch aktualisieren](https://github.com/archi-lab/prox-project-service/issues/30)
 
 Die Tags sollen dem Project Service hinzugefügt werden.
 
-**Ergebnis:**  [Tag System im Project Service](https://github.com/Archi-Lab/prox-project-service/wiki/Tag-System).
+**Ergebnis:** [Tag System im Project Service](https://github.com/Archi-Lab/prox-project-service/wiki/Tag-System).
+____
 
+#### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
+<span style="color:red">Beschreibung TBD</span>  
+**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()<span style="color:red">TBD: Link setzen</span>  
+____
 
-
-
-#### Web Client
-##### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
-
-##### **Issue:** [Projekt-Tag in der Übersicht und Detailseite anzeigen](https://github.com/archi-lab/prox-web-client/issues/54)
+#### **Issue:** [Projekt-Tag in der Übersicht und Detailseite anzeigen](https://github.com/archi-lab/prox-web-client/issues/54)
 
 Die Projektübersicht, sowie die Projektdetailseite sollte um einen Bereich erweitert werden, in dem die Tags angezeigt werden.
 
 **Ergebniss:** Die Tags werden jetzt im unteren Bereich eines Projekts in Chips ([Siehe "Chips | Angular Material"](https://material.angular.io/components/chips/overview)) dargestellt.
+____
 
-#### API Gateway
-
-##### **Issue:** [Tag Routen und Weiterleitung konfigurieren](https://github.com/archi-lab/prox-api-gateway/issues/3)
+#### **Issue:** [Tag Routen und Weiterleitung konfigurieren](https://github.com/archi-lab/prox-api-gateway/issues/3)
 
 Es müssen neue Routen definiert werden für das Tag Repository im project-service.
 Diese lauten: /tags/  und /profiles/tags/
 Die Routen werden zum project-service weitergeleitet.
 
 **Ergebnis:**  [Routen](https://github.com/Archi-Lab/prox-api-gateway/blob/master/src/main/resources/application.yml).
+____
 
 
 
+### Sonstiges (ohne Epic)
+Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
+____
 
-
-## Sonstiges
-#### Module Service
-##### **Issue:** [Import der Module optimieren](https://github.com/Archi-Lab/prox-module-service/issues/8)   
+#### **Issue:** [Import der Module optimieren](https://github.com/Archi-Lab/prox-module-service/issues/8)   
 
 Das Importieren der Module aus dem HOPS dauert in der Regel circa 2 Minuten. Dies ist eindeutig zu lange für die Menge an Daten.
 
 **Ergebnis:** Durch das Nutzen einer HashMap als Cache konnte der Importiervorgang auf 10 Sekunden reduziert werden.
+____
 
-##### **Issue:** [Regelmäßig Module von Hops laden](https://github.com/archi-lab/prox-module-service/issues/9)   
+#### **Issue:** [Regelmäßig Module von Hops laden](https://github.com/archi-lab/prox-module-service/issues/9)   
 
 Der Module Service soll nicht nur beim Start Module vom Hops laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen.      
 
 **Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module aus dem Hops in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Module Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Beide Zeiten können in den Application Properties eingestellt werden. 
+____
 
-#### Project Service
-##### **Issue:** [Regelmäßig Module updaten](https://github.com/Archi-Lab/prox-project-service/issues/25)   
+#### **Issue:** [Regelmäßig Module updaten](https://github.com/Archi-Lab/prox-project-service/issues/25)   
 
 Der Project Service soll nicht nur beim Start Module vom Mode Service laden, sondern in regelmäßigen Abständen, um später im Produktionsbetrieb neue Studiengänge und Module zu erhalten, ohne neu gestartet werden zu müssen. Zusätzlich soll die Abhängigkeit zum Modul Service aufgelöst werden, dass dieser immer zuerst gestartet werden muss.     
 
 **Ergebnis:**  Die Klasse ImportConfig wurde von SchedulingConfigurer abgeleitet. Dadurch kann der Import der Module vom Module Service in regelmäßigen Abständen durchgeführt werden. Dabei werden zwei Fälle unterschieden. Wenn noch keine Daten im Project Service sind, wird in kleinen Zeitabständen (10 sec) nach neuen Daten gesucht. Wenn dagegen bereits Daten vorhanden sind, wird diese Abfrage nur noch täglich ausgeführt. Zusätzlich gibt es eine Zeit (inital delay), um die erste Abfrage zu verzögern. Alle Zeiten können in den Application Properties eingestellt werden. 
+____
 
-##### **Issue:** [Dokumentationsstruktur anpassen in den Service Wikis für Ressourcen und Berechtigungen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/7)
+#### **Issue:** [Dokumentationsstruktur anpassen in den Service Wikis für Ressourcen und Berechtigungen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/7)
 
 Überarbeitung der Wiki Struktur von den Service wikis. Das Konzept wurde leicht geändert. Informationen zu Constraints der Felder wurden hinzugefügt. Neue Ressource Tag wurde hinzugefügt, sowie weitere allgemeine Aufbereitungen der Präsentation. Zusätzlich wurden die Zugriffsberechtigungne der Routen angepasst.
 
 **Ergebnis:**  [Ressourcen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen), [Berechtigungen project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Berechtigungen),    [Ressourcen module-service](https://github.com/Archi-Lab/prox-module-service/wiki/Ressourcen)
+____
 
-##### **Issue:** [Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten => Recherche](https://github.com/Archi-Lab/prox-project-service/issues/27)     
-   
+#### **Issue:** [Unterschiedliche Syntax von H2 und Postgres führt zu Konflikten => Recherche](https://github.com/Archi-Lab/prox-project-service/issues/27)
 Die Syntax von H2 und Postgres unterscheidet sich. Zum Beispiel erwartet H2 die Syntax "rename col_1 to col_2", während die Syntax für Postgres "rename column col_1 to col_2" lautet.   
 Dieses Problem tritt bei der Ausführung von Migration Skripten mittels Flyway auf, da für die Tests H2 verwendet wird und für die Produktion Postgres.
 
 **Ergebnis:** H2 bietet zwar die Möglichkeit mittels Definition eines Modes die Postgres Syntax zu übernehmen. H2 akzeptiert dabei aber nur die Syntax und verwaltet nicht die Meta Tabellen (z. B. PG_Class) und kann daher nicht in Verbindung mit Flyway verwendet werden.   
 Abschließend wurde beschlossen, Flyway für die Tests zu deaktivieren und die H2 Datenbank mittels create-drop immer neu zu erstellen.
- 
+ ____
