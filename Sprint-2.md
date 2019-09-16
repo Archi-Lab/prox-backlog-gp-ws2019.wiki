@@ -15,27 +15,27 @@ Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung de
 ### Epic 1: [Tag Recommendations](https://github.com/archi-lab/prox-backlog-ws19/issues/8)
 ```diff
 - TBD: Beschreibung des Epics
-```  
+```
 ____
 #### **Issue:** [Tag Service (+repo) anlegen](https://github.com/archi-lab/prox-backlog-ws19/issues/14)
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 #### **Issue:** [Tag Konzept (neuer Service?) ausarbeiten](https://github.com/archi-lab/prox-backlog-ws19/issues/15)
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
 ### Epic 2: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
 ```diff
 - TBD: Beschreibung des Epics
-```  
+```
 ____
 #### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
 ```diff
@@ -43,40 +43,43 @@ ____
 - TBD: Was musste nach Sprint 1 noch gemacht werden
 - TBD: Verlinkung setzen
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
 ### Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
 ```diff
 - TBD: Beschreibung des Epics
-```  
+```
 ____
 #### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
 ### Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
 ```diff
 - TBD: Beschreibung des Epics
-```  
+```
 ____
 #### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
 ```diff
-- TBD: Beschreibung
+Im project-service sollen Testdaten erzeugt werdne, mit denen das system in Bezug zu großen Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
+
+Im project-service gibt es eine Funktion zur Erzeugung von den Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
+
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
@@ -84,7 +87,7 @@ ____
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
@@ -92,7 +95,7 @@ ____
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
@@ -104,7 +107,7 @@ ____
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
@@ -112,7 +115,7 @@ ____
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
@@ -122,7 +125,7 @@ ____
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
@@ -130,7 +133,7 @@ ____
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
-```  
+```
 **Ergebnis:**
 ____
 
