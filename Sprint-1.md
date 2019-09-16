@@ -79,8 +79,11 @@ Dozenten sollen die Möglichkeit haben, beim Bearbeiten des Projektes Kurzbeschr
 ____
 
 #### **Issue:** [Alle Module eines Studiengangs auswählen](https://github.com/Archi-Lab/prox-web-client/issues/53)  
-<span style="color:red">Beschreibung TBD</span>  
-**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()<span style="color:red">TBD: Link setzen</span>  
+```diff
+- Beschreibung TBD
+- Verlinkung setzen
+```
+**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()
 ____
 
 #### **Issue:** [Beschreibung => Kurzbeschreibung, ohne Längenbeschränkung, höchstens im Layout](https://github.com/archi-lab/prox-project-service/issues/21)   
@@ -93,7 +96,9 @@ Das Projekt sollte erweitert werden. Aus der bisherigen Beschreibung wurde die K
 ____
 
 #### **Issue:** [bi direktional verlinkung  modules study course  ](https://github.com/Archi-Lab/prox-project-service/issues/33)   
-<span style="color:red">Beschreibung TBD, Warum war die Verlinkung notwendig</span>  
+```diff
+- Beschreibung TBD, Warum war die Verlinkung notwendig
+```
 
 **Ergebnis:** Es wurde eine bi-direktionale Beziehung zwischen Modulen und StudyCourses erzeugt (One to Many). Die Verlinkung existiert in beiden Entitäten, damit über die Rest API ein Direktzugriff von Modulen auf StudyCourses möglich ist.
 Hierzu wurde auch eine Datenbankmigration durchgeführt. Migrationsskript: V8.
@@ -162,8 +167,11 @@ Die Tags sollen dem Project Service hinzugefügt werden.
 ____
 
 #### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
-<span style="color:red">Beschreibung TBD</span>  
-**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()<span style="color:red">TBD: Link setzen</span>  
+```diff
+- Beschreibung TBD
+- Verlinkung setzen
+```
+**Ergebnis:** In Sprint 2 übernommen: [Sprint 2 - Issue]()
 ____
 
 #### **Issue:** [Projekt-Tag in der Übersicht und Detailseite anzeigen](https://github.com/archi-lab/prox-web-client/issues/54)
