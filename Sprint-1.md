@@ -15,7 +15,9 @@ Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung de
 ### Epic 1: [Projekt-Typen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/1)
 #### Web Client
 ##### **Issue:** [Im Editor Auswahlmöglichkeit für Projekttyp anpassen](https://github.com/archi-lab/prox-web-client/issues/46)   
-##### **Issue:** [Im Editor Auswahlmöglichkeit für Studiengang anpassen](https://github.com/archi-lab/prox-web-client/issues/47)   
+##### **Issue:** [Im Editor Auswahlmöglichkeit für Studiengang anpassen](https://github.com/archi-lab/prox-web-client/issues/47)
+**Ergebnis** [Redesign der Modulauswahl](https://github.com/Archi-Lab/prox-web-client/wiki/Verkn%C3%BCpfung-von-Projekten-und-Modulen#redesign-der-modulauswahl-zur-verbesserung-der-usability)
+   
 #### Module Service
 ##### **Issue:** [Neue Filtermethode nach Modultyp](https://github.com/archi-lab/prox-module-service/issues/7)   
 
