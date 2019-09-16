@@ -48,9 +48,7 @@ ____
 ____
 
 ### Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
-```diff
-- TBD: Beschreibung des Epics
-```
+Die Darstellung der einzelnen Projekte in der Projektübersicht soll verbessert werden, indem z. B. Überschriften wie "Titel" nicht mehr angezeigt werden. Zusützlich sollen alle Projekte angezeigt werden können (auf mehrere Seiten verteilt).
 ____
 #### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
 ```diff
@@ -67,10 +65,8 @@ ____
 ____
 #### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
 Im Project-Service sollen Testdaten erzeugt werden, mit denen das System im Bezug auf große Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
-```diff
-- TBD: Ergebnis
-```
-**Ergebnis:** Im Project-Service gibt es eine Funktion zur Erzeugung von den Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
+
+**Ergebnis:** Im Project-Service gibt es eine Funktion zur Erzeugung von  Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
 
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
