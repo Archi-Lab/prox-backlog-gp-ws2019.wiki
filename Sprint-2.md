@@ -104,21 +104,18 @@ ____
 ____
 
 #### Bug [Label-Farben für "verfügbar", "laufend" und "abgeschlossen" sollten sich unterscheiden](https://github.com/archi-lab/prox-web-client/issues/43)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-**Ergebnis:**
+
+Damit die verschiedenen Stadien der Projekte besser unterschieden werden können, sollen die Labels verschiedene Farben zugewiesen bekommen. Durch einen Bug wurden zwei Stadien mit der gleichen Farbe angezeigt.
+
+**Ergebnis:** Der Bug wurde behoben und Projekte mit dem Status "Verfügbar" werden nun anstatt mit einem Blauen Label, jetzt mit einem grünen Label versehen.
 ____
 
 #### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Project Service)](https://github.com/archi-lab/prox-project-service/issues/35)
 #### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Web Client)](https://github.com/archi-lab/prox-web-client/issues/58)
 
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-**Ergebnis:**
+Die Benennung von einem Label/Attribut sollte auf allen Seiten konsistent sein.
+
+**Ergebnis:** Das Label "Voraussetzung" wurde durch "Teilnahmevoraussetzungen" ersetzt.
 ____
 
 
