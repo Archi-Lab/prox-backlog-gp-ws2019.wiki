@@ -12,7 +12,7 @@ Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 
 Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meißt in einem Text behandelt.   
 
 
-### Epic 1: [Tag Recommendations](https://github.com/archi-lab/prox-backlog-ws19/issues/8)
+### 	Epic 1: [Tag Recommendations](https://github.com/archi-lab/prox-backlog-ws19/issues/8)
 ```diff
 - TBD: Beschreibung des Epics
 ```
@@ -22,17 +22,63 @@ ____
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
+
+
 ____
 #### **Issue:** [Tag Konzept (neuer Service?) ausarbeiten](https://github.com/archi-lab/prox-backlog-ws19/issues/15)
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
+
+
+____
+#### **Issue:** [Tag Klassen löschen](https://github.com/Archi-Lab/prox-project-service/issues/37)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+Das neue Tag Konzept bedarf der Erstellung des tag-services. Dies hat zur Folge, dass die Tag Klassen aus dem project-service gelöscht werden müssen. Dies betrifft alle Klassen und Felder, die in Bezug zu Tags stehen.
+
+**Ergebnis:**
+
+Es gibt keine Tag Klassen mehr im project-service. Der tag-service besitzt TagCollections die zu einer Entität assoziiert sind per ID.
+
+____
+#### **Issue:** [Link zu tag-service setzen in project entity Ressource](https://github.com/Archi-Lab/prox-project-service/issues/38)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+Die Projekt Ressourcen müssen einen Link besitzen, der auf den Ort zeigt, wo dei Liste der Tags des Projektes sich befindet.  
+
+**Ergebnis:**
+
+Der Link wird über ein bean (ResourceProcessor) allen Projekt-Ressourcen hinzugefügt. Er besteht aus dem Link zu den tagCollections im tag-service und der UUID des Projektes. 
+
+____
+#### **Issue:** [Migration der Datenbank anpassen](https://github.com/Archi-Lab/prox-project-service/issues/39)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+Aufgrund des neuen Konzeptes für das Tag System ist es erforderlich, den project-service anzupassen und die Klassen und Felder, die sich auf Tags beziehen, zu löschen. Dies erfordert zusätzlich eine Anpassung der Datenbank.
+
+**Ergebnis:**
+
+Die Datenbank wurde über das Migrationsskript V9__remove_tags.sql angepasst. Die Tabellen tag, project_tags und tag_counter wurden gelöscht.
+
 ____
 
-### Epic 2: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
+### 	Epic 2: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
 ```diff
 - TBD: Beschreibung des Epics
 ```
@@ -44,10 +90,15 @@ ____
 - TBD: Verlinkung setzen
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
+
+
 ____
 
-### Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
+### 	Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
 Die Darstellung der einzelnen Projekte in der Projektübersicht soll verbessert werden, indem z. B. Überschriften wie "Titel" nicht mehr angezeigt werden. Zusützlich sollen alle Projekte angezeigt werden können (auf mehrere Seiten verteilt).
 ____
 #### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
@@ -55,10 +106,15 @@ ____
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
+
+
 ____
 
-### Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
+### 	Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
 ```diff
 - TBD: Beschreibung des Epics
 ```
@@ -71,7 +127,7 @@ Im Project-Service sollen Testdaten erzeugt werden, mit denen das System im Bezu
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
 Um die Migrationsskripte zu testen sollte ein Backup der Produktionsumgebung eingespielt und alle Migrationsskripte ausgeführt werden. Dadurch soll sichergestellt werden, dass alle Daten erhalten bleiben und die Skripte fehlerfrei ausgeführt werden.   
-   
+
 **Ergebnis:** Das Backup wurde lokal wiederhergestellt und die Migrationen beim Start des Project Service automatisch von Flyway ausgeführt. Dabei ist alles fehlerfrei durchgelaufen und die Projekte werden noch immer korrekt dargestellt.
 ____
 
@@ -80,7 +136,10 @@ ____
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
 ____
 
 #### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
@@ -88,7 +147,10 @@ ____
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
 ____
 
 ### Sonstiges (ohne Epic)
@@ -100,7 +162,10 @@ ____
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+
 **Ergebnis:**
+
 ____
 
 #### Bug [Label-Farben für "verfügbar", "laufend" und "abgeschlossen" sollten sich unterscheiden](https://github.com/archi-lab/prox-web-client/issues/43)
