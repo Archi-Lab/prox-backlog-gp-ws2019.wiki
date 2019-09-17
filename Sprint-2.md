@@ -111,18 +111,11 @@ Damit die verschiedenen Stadien der Projekte besser unterschieden werden können
 ____
 
 #### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Project Service)](https://github.com/archi-lab/prox-project-service/issues/35)
+
 #### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Web Client)](https://github.com/archi-lab/prox-web-client/issues/58)
 
 Die Benennung von einem Label/Attribut sollte auf allen Seiten konsistent sein.
 
 **Ergebnis:** Das Label "Voraussetzung" wurde durch "Teilnahmevoraussetzungen" ersetzt.
-____
-
-
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-**Ergebnis:**
 ____
 
