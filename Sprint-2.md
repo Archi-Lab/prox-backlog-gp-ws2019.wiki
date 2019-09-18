@@ -150,6 +150,17 @@ ____
 
 
 **Ergebnis:**
+____
+
+### 	Epic 5: [Decorator PP/BA/MA für Projekte](https://github.com/archi-lab/prox-backlog-ws19/issues/13)
+
+Es soll sofort ersichtlich sein, welche(n) Projekttyp(en) ein Projekt hat.
+___
+#### **Issue:** [Typ BA/PP/MA zur Projektübersicht hinzufügen](https://github.com/archi-lab/prox-web-client/issues/63)
+
+Der Projekttyp eines Projekts, soll durch PP/BB/MA in der Projektübersicht angezeigt werden.
+
+**Ergebnis:** Das Layout eines Projekts in der Projektübersicht wurde um das Feld "Projekttypen" erweitert. Hier werden die Projekttypen (BA) Bachelorarbeit, (MA) Masterarbeit und (PP) Praxisprojekt angezeigt.
 
 ____
 
