@@ -126,6 +126,7 @@ ____
 ### 	Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
 Die Darstellung der einzelnen Projekte in der Projektübersicht soll verbessert werden, indem z. B. Überschriften wie "Titel" nicht mehr angezeigt werden. Zusützlich sollen alle Projekte angezeigt werden können (auf mehrere Seiten verteilt).
 ____
+
 #### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
 ```diff
 - TBD: Beschreibung
@@ -134,9 +135,16 @@ ____
 
 
 **Ergebnis:**
+____
+
+#### **Issue:** [Neues Layout für ein Projekt in der Projektdetailansicht](https://github.com/archi-lab/prox-web-client/issues/64)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
 
 
-
+**Ergebnis:**
 ____
 
 ### 	Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
@@ -166,17 +174,6 @@ ____
 **Ergebnis:**
 
 ____
-
-#### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-
-
-**Ergebnis:**
-____
-
 ### 	Epic 5: [Decorator PP/BA/MA für Projekte](https://github.com/archi-lab/prox-backlog-ws19/issues/13)
 
 Es soll sofort ersichtlich sein, welche(n) Projekttyp(en) ein Projekt hat.
@@ -185,7 +182,7 @@ ___
 
 Der Projekttyp eines Projekts, soll durch PP/BB/MA in der Projektübersicht angezeigt werden.
 
-**Ergebnis:** Das Layout eines Projekts in der Projektübersicht wurde um das Feld "Projekttypen" erweitert. Hier werden die Projekttypen (BA) Bachelorarbeit, (MA) Masterarbeit und (PP) Praxisprojekt angezeigt.
+**Ergebnis:** Das Layout eines Projekts in der Projektübersicht wurde um das Feld "Projekttypen" erweitert. Hier werden die dem Projekt zugeordneten Projekttypen wie (BA) Bachelorarbeit, (MA) Masterarbeit und (PP) Praxisprojekt angezeigt.
 
 ____
 
