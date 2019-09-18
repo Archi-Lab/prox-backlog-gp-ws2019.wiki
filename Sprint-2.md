@@ -30,29 +30,26 @@ ____
 
 ____
 #### **Issue:** [Tag Konzept (neuer Service?) ausarbeiten](https://github.com/archi-lab/prox-backlog-ws19/issues/15)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-
-
-**Ergebnis:**
-____
-
 #### **Issue:** [Neues Tag Konzept implementieren](https://github.com/archi-lab/prox-tag-service/issues/1)
 
+Vor der Umsetzung des Tag Microservices sollte das Konzept aus Sprint 1 noch einmal überarbeitet werden und anschließend im neuen Tag Service Projekt umgesetzt werden.
+
 ```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
+- TBD: Link setzen
 ```
 
-**Ergebnis:** 
+**Ergebnis:**    
+   
+ Das [Tag Konzept]() wurde überarbeitet und entsprechend im Tag Service umgesetzt.
 ____
+
 
 #### **Issue:** [Tag Recommendations berechnen](https://github.com/archi-lab/prox-tag-service/issues/2)
 Um dem Benutzer Vorschläge für Tags unterbreiten zu können, muss ermittelt werden, welche Tags häufig gemeinsam verwendet werden.
 
-**Ergebnis:** [Tag Counter](https://github.com/Archi-Lab/prox-tag-service/wiki/Tag-Counter)
+**Ergebnis:**    
+    
+[Tag Counter](https://github.com/Archi-Lab/prox-tag-service/wiki/Tag-Counter)
 ____
 
 
@@ -66,6 +63,19 @@ ____
 **Ergebnis:** 
 
 ____
+
+
+#### **Issue:** [Tag Tests implementieren](https://github.com/archi-lab/prox-tag-service/issues/4)
+
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+
+**Ergebnis:** 
+
+____
+
 #### **Issue:** [Tag Klassen löschen](https://github.com/Archi-Lab/prox-project-service/issues/37)
 
 Das neue Tag Konzept bedarf der Erstellung des tag-services. Dies hat zur Folge, dass die Tag Klassen aus dem project-service gelöscht werden müssen. Dies betrifft alle Klassen und Felder, die in Bezug zu Tags stehen.
