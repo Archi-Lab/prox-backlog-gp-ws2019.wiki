@@ -34,13 +34,10 @@ ____
 
 Vor der Umsetzung des Tag Microservices sollte das Konzept aus Sprint 1 noch einmal überarbeitet werden und anschließend im neuen Tag Service Projekt umgesetzt werden.
 
-```diff
-- TBD: Link setzen
-```
 
 **Ergebnis:**    
    
- Das [Tag Konzept]() wurde überarbeitet und entsprechend im Tag Service umgesetzt.
+ Das [Tag Konzept](https://github.com/Archi-Lab/prox-backlog-ws19/wiki/Tag-Konzept#sprint-2---tag-system-als-eigener-microservice) wurde überarbeitet und entsprechend im Tag Service umgesetzt.
 ____
 
 
