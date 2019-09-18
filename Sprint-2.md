@@ -104,6 +104,14 @@ ____
 ```diff
 - TBD: Beschreibung des Epics
 ```
+
+____
+#### **Issue:** [Tag Collections implizit automatisch anlegen](https://github.com/archi-lab/prox-tag-service/issues/5)
+Tag Collections sollen nicht von außen verwaltet werden müssen. Daher, wenn ein Aufruf erfolgt, der auf einer nicht existierenden Tag Collection etwas hinzufügen will, soll diese automatisch angelegt werden.    
+    
+**Ergebnis:**   
+   
+Der TagCollectionController wurde erstellt und die Get Methode überschrieben, um bei der Anfrage einer nicht vorhandenen Collection diese autoatmisch anzulegen.
 ____
 #### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
 ```diff
