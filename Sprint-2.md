@@ -37,15 +37,37 @@ ____
 
 
 **Ergebnis:**
-
-
-
 ____
-#### **Issue:** [Tag Klassen löschen](https://github.com/Archi-Lab/prox-project-service/issues/37)
+
+#### **Issue:** [Neues Tag Konzept implementieren](https://github.com/archi-lab/prox-tag-service/issues/1)
+
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
+
+**Ergebnis:** 
+____
+
+#### **Issue:** [Tag Recommendations berechnen](https://github.com/archi-lab/prox-tag-service/issues/2)
+Um dem Benutzer Vorschläge für Tags unterbreiten zu können, muss ermittelt werden, welche Tags häufig gemeinsam verwendet werden.
+
+**Ergebnis:** [Tag Counter](https://github.com/Archi-Lab/prox-tag-service/wiki/Tag-Counter)
+____
+
+
+#### **Issue:** [Tag Recommendations bereitstellen](https://github.com/archi-lab/prox-tag-service/issues/3)
+
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+
+**Ergebnis:** 
+
+____
+#### **Issue:** [Tag Klassen löschen](https://github.com/Archi-Lab/prox-project-service/issues/37)
+
 Das neue Tag Konzept bedarf der Erstellung des tag-services. Dies hat zur Folge, dass die Tag Klassen aus dem project-service gelöscht werden müssen. Dies betrifft alle Klassen und Felder, die in Bezug zu Tags stehen.
 
 **Ergebnis:**
@@ -54,10 +76,7 @@ Es gibt keine Tag Klassen mehr im project-service. Der tag-service besitzt TagCo
 
 ____
 #### **Issue:** [Link zu tag-service setzen in project entity Ressource](https://github.com/Archi-Lab/prox-project-service/issues/38)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+
 Die Projekt Ressourcen müssen einen Link besitzen, der auf den Ort zeigt, wo dei Liste der Tags des Projektes sich befindet.  
 
 **Ergebnis:**
@@ -66,10 +85,6 @@ Der Link wird über ein bean (ResourceProcessor) allen Projekt-Ressourcen hinzug
 
 ____
 #### **Issue:** [Migration der Datenbank anpassen](https://github.com/Archi-Lab/prox-project-service/issues/39)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
 Aufgrund des neuen Konzeptes für das Tag System ist es erforderlich, den project-service anzupassen und die Klassen und Felder, die sich auf Tags beziehen, zu löschen. Dies erfordert zusätzlich eine Anpassung der Datenbank.
 
 **Ergebnis:**
