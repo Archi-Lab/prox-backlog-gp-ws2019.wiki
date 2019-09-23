@@ -51,14 +51,11 @@ ____
 
 
 #### **Issue:** [Tag Recommendations bereitstellen](https://github.com/archi-lab/prox-tag-service/issues/3)
-
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+Um die Tag Empfehlungen von außen abrufbar zu machen, müssen diese über eine API-Schnittstelle verfügbar sein.
 
 **Ergebnis:** 
 
+[Tag Recommendations](https://github.com/Archi-Lab/prox-tag-service/wiki/Tag-Recommendation)
 ____
 
 
