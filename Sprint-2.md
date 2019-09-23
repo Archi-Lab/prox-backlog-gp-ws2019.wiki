@@ -90,9 +90,7 @@ Die Datenbank wurde über das Migrationsskript V9__remove_tags.sql angepasst. Di
 ____
 
 ### 	Epic 2: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
-```diff
-- TBD: Beschreibung des Epics
-```
+Es soll eine erste Version eines Tag-Editors für Projekte angelegt werden. Dieser erlaubt es Tags für Projekte und später für weitere Entities anzulegen. Ausgelagert werden Tags dabei in einen eigenen Service.
 
 ____
 #### **Issue:** [Tag Collections implizit automatisch anlegen](https://github.com/archi-lab/prox-tag-service/issues/5)
