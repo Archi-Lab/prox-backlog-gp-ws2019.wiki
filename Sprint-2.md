@@ -111,7 +111,8 @@ Tag Collections sollen nicht von außen verwaltet werden müssen. Daher, wenn ei
     
 **Ergebnis:**   
    
-Der TagCollectionController wurde erstellt und die Get Methode überschrieben, um bei der Anfrage einer nicht vorhandenen Collection diese autoatmisch anzulegen.
+Es wurde ein Filter "TagCollectionCreator" erstellt, welche auf REST Anfragen auf die URI "/tagCollections/{id}/tags" hört. Wenn eine angefragte TagCollection nicht existiert, wird diese erstellt.
+
 ____
 #### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
 ```diff
