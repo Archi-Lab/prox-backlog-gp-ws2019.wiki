@@ -117,29 +117,31 @@ ____
 ____
 
 ### 	Epic 3: [Kompaktere, "effizientere" Darstellung der Projektübersicht](https://github.com/archi-lab/prox-backlog-ws19/issues/9)
-Die Darstellung der einzelnen Projekte in der Projektübersicht soll verbessert werden, indem z. B. Überschriften wie "Titel" nicht mehr angezeigt werden. Zusützlich sollen alle Projekte angezeigt werden können (auf mehrere Seiten verteilt).
+Die Darstellung der einzelnen Projekte in der Projektübersicht soll verbessert werden, indem z. B. Überschriften wie "Titel" nicht mehr angezeigt werden. Zusätzlich sollen alle Projekte angezeigt werden können (auf mehrere Seiten verteilt).
 ____
 
 #### **Issue:** [Neues Layout für ein Projekt in der Projektübersicht](https://github.com/archi-lab/prox-web-client/issues/62)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
 
+Ein Projekt in der Projektübersicht soll ein neues Layout bekommen. Das neue Layout soll deutlich kompakter und übersichtlicher sein. Dabei sollen die wesentlichen Informationen direkt ersichtlich sein.
 
-**Ergebnis:**
+**Ergebnis:** Das Layout wurde so überarbeitet, dass unnötige Labels wie "Titel","Status", etc. entfernt wurden. Die Kurzbeschreibung wird gekürzt, sollte diese sehr lang sein. Durch einen Button "Mehr Anzeigen", kann man sich auf Wunsch die ganze Kurzbeschreibung wieder anzeigen lassen. Die Projekte werden jetzt ausschließlich untereinander und nicht nebeneinander angezeigt.
 ____
 
 #### **Issue:** [Neues Layout für ein Projekt in der Projektdetailansicht](https://github.com/archi-lab/prox-web-client/issues/64)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+
+Das Projektlayout in der Projektdetailansicht wurde an das Projektlayout in der Projektübersicht angepasst.
 
 
-**Ergebnis:**
+**Ergebnis:** Das Layout wurde an das Projektlayout aus der Projektübersicht angepasst. Zusätzlich wurde in das Layout die komplette Projektbeschreibung integriert.
 ____
 
+#### **Issue:** [Teilnahmevoraussetzungen in der Übersicht darstellen](https://github.com/archi-lab/prox-web-client/issues/60)
+
+
+Die Teilnahmevoraussetzungen sollen auch in der Projektübersicht dargestellt werden.
+
+**Ergebnis:** Die Projektübersicht wurde um ein Feld "Teilnahmevoraussetzung" erweitert, wo diese nun dargestellt werden.
+____
 ### 	Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
 ```diff
 - TBD: Beschreibung des Epics
