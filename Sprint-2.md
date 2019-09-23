@@ -56,13 +56,10 @@ ____
 
 #### **Issue:** [Tag Tests implementieren](https://github.com/archi-lab/prox-tag-service/issues/4)
 
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+Um Tags und die Tag Empfehlungen automatisch testen zu können, sollen geeignete Tests implementiert werden.
 
 **Ergebnis:** 
-
+Es wurden Tests zu CRUD Operationen von Tags und zu Tag-Empfehlungen erstellt.
 ____
 
 #### **Issue:** [Tag Klassen löschen](https://github.com/Archi-Lab/prox-project-service/issues/37)
