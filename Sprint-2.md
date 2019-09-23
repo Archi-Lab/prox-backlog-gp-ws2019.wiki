@@ -13,19 +13,14 @@ Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung de
 
 
 ### 	Epic 1: [Tag Recommendations](https://github.com/archi-lab/prox-backlog-ws19/issues/8)
-```diff
-- TBD: Beschreibung des Epics
-```
+Zu einer Menge an Tags soll es möglich sein, weitere Tags im verwandten Kontext empfohlen zu bekommen. So spart der Nutzer Zeit und Energie beim Anlegen von Tags.
 ____
 #### **Issue:** [Tag Service (+repo) anlegen](https://github.com/archi-lab/prox-backlog-ws19/issues/14)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+Tags sollen in einen gesonderten Microservice ausgelagert werden, um diese später in verschiedenen Kontexten anwenden zu können. Dazu musste ein neues Github-Repository angelegt werden, damit in diesem ein neuer Tag-Service angelegt werden konnte.
 
 
 **Ergebnis:**
-
+[Tag Service](https://github.com/Archi-Lab/prox-tag-service)
 
 
 ____
