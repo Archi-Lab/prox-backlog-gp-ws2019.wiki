@@ -177,15 +177,6 @@ ____
 
 ### Sonstiges (ohne Epic)
 Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
-____
-
-#### Bug [Beim Bearbeiten eines Projektes Modulkacheln wiederherstellen](https://github.com/archi-lab/prox-web-client/issues/56)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-
-**Ergebnis**   
 
 ____
 
