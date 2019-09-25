@@ -9,7 +9,7 @@ Zusätzlich sollten Projekte in der Projektübersicht kompakter und effizienter 
 
 ## Epics/Issues
 Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 2 aufgelistet, erläutert und deren Ergebnisse vorgestellt.
-Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meißt in einem Text behandelt.   
+Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meist in einem Text behandelt.   
 
 
 ### 	Epic 1: [Tag Recommendations](https://github.com/archi-lab/prox-backlog-ws19/issues/8)
@@ -61,10 +61,10 @@ ____
 
 #### **Issue:** [Tag Klassen löschen](https://github.com/Archi-Lab/prox-project-service/issues/37)
 
-Das neue Tag Konzept bedarf der Erstellung des tag-services. Dies hat zur Folge, dass die Tag Klassen aus dem project-service gelöscht werden müssen. Dies betrifft alle Klassen und Felder, die in Bezug zu Tags stehen.
+Das neue Tag Konzept bedarf der Erstellung des Tag Services. Dies hat zur Folge, dass die Tag Klassen aus dem Project Service gelöscht werden müssen. Dies betrifft alle Klassen und Felder, die in Bezug zu Tags stehen.
 
 **Ergebnis**   
-Es gibt keine Tag Klassen mehr im project-service. Der tag-service besitzt TagCollections die zu einer Entität assoziiert sind per ID.
+Es gibt keine Tag Klassen mehr im Project Service. Der Tag Service besitzt TagCollections die zu einer Entität assoziiert sind per ID.
 
 ____
 #### **Issue:** [Link zu tag-service setzen in project entity Ressource](https://github.com/Archi-Lab/prox-project-service/issues/38)
@@ -72,11 +72,11 @@ ____
 Die Projekt Ressourcen müssen einen Link besitzen, der auf den Ort zeigt, wo dei Liste der Tags des Projektes sich befindet.  
 
 **Ergebnis**   
-Der Link wird über ein bean (ResourceProcessor) allen Projekt-Ressourcen hinzugefügt. Er besteht aus dem Link zu den tagCollections im tag-service und der UUID des Projektes. 
+Der Link wird über ein bean (ResourceProcessor) allen Projekt-Ressourcen hinzugefügt. Er besteht aus dem Link zu den tagCollections im Tag Service und der UUID des Projektes. 
 
 ____
 #### **Issue:** [Migration der Datenbank anpassen](https://github.com/Archi-Lab/prox-project-service/issues/39)
-Aufgrund des neuen Konzeptes für das Tag System ist es erforderlich, den project-service anzupassen und die Klassen und Felder, die sich auf Tags beziehen, zu löschen. Dies erfordert zusätzlich eine Anpassung der Datenbank.
+Aufgrund des neuen Konzeptes für das Tag System ist es erforderlich, den Project Service anzupassen und die Klassen und Felder, die sich auf Tags beziehen, zu löschen. Dies erfordert zusätzlich eine Anpassung der Datenbank.
 
 **Ergebnis**    
 Die Datenbank wurde über das Migrationsskript V9__remove_tags.sql angepasst. Die Tabellen tag, project_tags und tag_counter wurden gelöscht.
@@ -135,18 +135,18 @@ Die Teilnahmevoraussetzungen sollen auch in der Projektübersicht dargestellt we
 Die Projektübersicht wurde um ein Feld "Teilnahmevoraussetzung" erweitert, wo diese nun dargestellt werden.
 ____
 ### 	Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
-Der Umgang des Prox mit viele Projekten soll verbessert werden. Dafür soll Paging eingebaut werden, um nicht nur 20 Projekte anzeigen zu können und mit den Daten aus dem Live System und einem zu entwickelden Test Tool getestet werden.
+Der Umgang des Prox mit viele Projekten soll verbessert werden. Dafür soll Paging eingebaut werden, um nicht nur 20 Projekte anzeigen zu können, und mit den Daten aus dem Live System und einem zu entwickelnden Test Tool getestet werden.
 
 ____
 #### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
 Im Project-Service sollen Testdaten erzeugt werden, mit denen das System im Bezug auf große Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
 
 **Ergebnis**    
-Im Project-Service gibt es eine Funktion zur Erzeugung von  Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
+Im Project-Service gibt es eine Funktion zur Erzeugung von Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist. Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
 
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
-Um die Migrationsskripte zu testen sollte ein Backup der Produktionsumgebung eingespielt und alle Migrationsskripte ausgeführt werden. Dadurch soll sichergestellt werden, dass alle Daten erhalten bleiben und die Skripte fehlerfrei ausgeführt werden.   
+Um die Migrationsskripte zu testen, sollte ein Backup der Produktionsumgebung eingespielt und alle Migrationsskripte ausgeführt werden. Dadurch soll sichergestellt werden, dass alle Daten erhalten bleiben und die Skripte fehlerfrei ausgeführt werden.   
 
 **Ergebnis**    
 Das Backup wurde lokal wiederhergestellt und die Migrationen beim Start des Project Service automatisch von Flyway ausgeführt. Dabei ist alles fehlerfrei durchgelaufen und die Projekte werden noch immer korrekt dargestellt.
@@ -179,7 +179,7 @@ ____
 Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
 ____
 
-#### Bug [Beim bearbeiten eines Projektes Modulkacheln wiederherstellen](https://github.com/archi-lab/prox-web-client/issues/56)
+#### Bug [Beim Bearbeiten eines Projektes Modulkacheln wiederherstellen](https://github.com/archi-lab/prox-web-client/issues/56)
 ```diff
 - TBD: Beschreibung
 - TBD: Ergebnis
@@ -194,7 +194,7 @@ ____
 Damit die verschiedenen Stadien der Projekte besser unterschieden werden können, sollen die Labels verschiedene Farben zugewiesen bekommen. Durch einen Bug wurden zwei Stadien mit der gleichen Farbe angezeigt.
 
 **Ergebnis**   
-Der Bug wurde behoben und Projekte mit dem Status "Verfügbar" werden nun anstatt mit einem Blauen Label, jetzt mit einem grünen Label versehen.
+Der Bug wurde behoben und Projekte mit dem Status "Verfügbar" werden nun anstatt mit einem blauen Label, jetzt mit einem grünen Label versehen.
 ____
 
 #### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Project Service)](https://github.com/archi-lab/prox-project-service/issues/35)
