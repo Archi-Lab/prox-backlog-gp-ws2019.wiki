@@ -19,7 +19,7 @@ ____
 Tags sollen in einen gesonderten Microservice ausgelagert werden, um diese später in verschiedenen Kontexten anwenden zu können. Dazu musste ein neues Github-Repository angelegt werden, damit in diesem ein neuer Tag-Service angelegt werden konnte.
 
 
-**Ergebnis:**
+**Ergebnis:**   
 [Tag Service](https://github.com/Archi-Lab/prox-tag-service)
 
 
@@ -30,8 +30,7 @@ ____
 Vor der Umsetzung des Tag Microservices sollte das Konzept aus Sprint 1 noch einmal überarbeitet werden und anschließend im neuen Tag Service Projekt umgesetzt werden.
 
 
-**Ergebnis:**    
-   
+**Ergebnis**    
  Das [Tag Konzept](https://github.com/Archi-Lab/prox-backlog-ws19/wiki/Tag-Konzept#sprint-2---tag-system-als-eigener-microservice) wurde überarbeitet und entsprechend im Tag Service umgesetzt.
 ____
 
@@ -39,8 +38,7 @@ ____
 #### **Issue:** [Tag Recommendations berechnen](https://github.com/archi-lab/prox-tag-service/issues/2)
 Um dem Benutzer Vorschläge für Tags unterbreiten zu können, muss ermittelt werden, welche Tags häufig gemeinsam verwendet werden.
 
-**Ergebnis:**    
-    
+**Ergebnis**   
 [Tag Counter](https://github.com/Archi-Lab/prox-tag-service/wiki/Tag-Counter)
 ____
 
@@ -48,8 +46,7 @@ ____
 #### **Issue:** [Tag Recommendations bereitstellen](https://github.com/archi-lab/prox-tag-service/issues/3)
 Um die Tag Empfehlungen von außen abrufbar zu machen, müssen diese über eine API-Schnittstelle verfügbar sein.
 
-**Ergebnis:** 
-
+**Ergebnis**    
 [Tag Recommendations](https://github.com/Archi-Lab/prox-tag-service/wiki/Tag-Recommendation)
 ____
 
@@ -58,7 +55,7 @@ ____
 
 Um Tags und die Tag Empfehlungen automatisch testen zu können, sollen geeignete Tests implementiert werden.
 
-**Ergebnis:** 
+**Ergebnis**   
 Es wurden Tests zu CRUD Operationen von Tags und zu Tag-Empfehlungen erstellt.
 ____
 
@@ -66,8 +63,7 @@ ____
 
 Das neue Tag Konzept bedarf der Erstellung des tag-services. Dies hat zur Folge, dass die Tag Klassen aus dem project-service gelöscht werden müssen. Dies betrifft alle Klassen und Felder, die in Bezug zu Tags stehen.
 
-**Ergebnis:**
-
+**Ergebnis**   
 Es gibt keine Tag Klassen mehr im project-service. Der tag-service besitzt TagCollections die zu einer Entität assoziiert sind per ID.
 
 ____
@@ -75,16 +71,14 @@ ____
 
 Die Projekt Ressourcen müssen einen Link besitzen, der auf den Ort zeigt, wo dei Liste der Tags des Projektes sich befindet.  
 
-**Ergebnis:**
-
+**Ergebnis**   
 Der Link wird über ein bean (ResourceProcessor) allen Projekt-Ressourcen hinzugefügt. Er besteht aus dem Link zu den tagCollections im tag-service und der UUID des Projektes. 
 
 ____
 #### **Issue:** [Migration der Datenbank anpassen](https://github.com/Archi-Lab/prox-project-service/issues/39)
 Aufgrund des neuen Konzeptes für das Tag System ist es erforderlich, den project-service anzupassen und die Klassen und Felder, die sich auf Tags beziehen, zu löschen. Dies erfordert zusätzlich eine Anpassung der Datenbank.
 
-**Ergebnis:**
-
+**Ergebnis**    
 Die Datenbank wurde über das Migrationsskript V9__remove_tags.sql angepasst. Die Tabellen tag, project_tags und tag_counter wurden gelöscht.
 
 ____
@@ -96,8 +90,7 @@ ____
 #### **Issue:** [Tag Collections implizit automatisch anlegen](https://github.com/archi-lab/prox-tag-service/issues/5)
 Tag Collections sollen nicht von außen verwaltet werden müssen. Daher, wenn ein Aufruf erfolgt, der auf einer nicht existierenden Tag Collection etwas hinzufügen will, soll diese automatisch angelegt werden.    
     
-**Ergebnis:**   
-   
+**Ergebnis**    
 Es wurde ein Filter "TagCollectionCreator" erstellt, welche auf REST Anfragen auf die URI "/tagCollections/{id}/tags" hört. Wenn eine angefragte TagCollection nicht existiert, wird diese erstellt.
 
 ____
@@ -109,8 +102,7 @@ ____
 - TBD: Ergebnis
 ```
 
-
-**Ergebnis:**
+**Ergebnis**   
 
 
 
@@ -124,39 +116,40 @@ ____
 
 Ein Projekt in der Projektübersicht soll ein neues Layout bekommen. Das neue Layout soll deutlich kompakter und übersichtlicher sein. Dabei sollen die wesentlichen Informationen direkt ersichtlich sein.
 
-**Ergebnis:** Das Layout wurde so überarbeitet, dass unnötige Labels wie "Titel","Status", etc. entfernt wurden. Die Kurzbeschreibung wird gekürzt, sollte diese sehr lang sein. Durch einen Button "Mehr Anzeigen", kann man sich auf Wunsch die ganze Kurzbeschreibung wieder anzeigen lassen. Die Projekte werden jetzt ausschließlich untereinander und nicht nebeneinander angezeigt.
+**Ergebnis**     
+Das Layout wurde so überarbeitet, dass unnötige Labels wie "Titel","Status", etc. entfernt wurden. Die Kurzbeschreibung wird gekürzt, sollte diese sehr lang sein. Durch einen Button "Mehr Anzeigen", kann man sich auf Wunsch die ganze Kurzbeschreibung wieder anzeigen lassen. Die Projekte werden jetzt ausschließlich untereinander und nicht nebeneinander angezeigt.
 ____
 
 #### **Issue:** [Neues Layout für ein Projekt in der Projektdetailansicht](https://github.com/archi-lab/prox-web-client/issues/64)
 
 Das Projektlayout in der Projektdetailansicht wurde an das Projektlayout in der Projektübersicht angepasst.
 
-
-**Ergebnis:** Das Layout wurde an das Projektlayout aus der Projektübersicht angepasst. Zusätzlich wurde in das Layout die komplette Projektbeschreibung integriert.
+**Ergebnis**   
+Das Layout wurde an das Projektlayout aus der Projektübersicht angepasst. Zusätzlich wurde in das Layout die komplette Projektbeschreibung integriert.
 ____
 
 #### **Issue:** [Teilnahmevoraussetzungen in der Übersicht darstellen](https://github.com/archi-lab/prox-web-client/issues/60)
-
-
 Die Teilnahmevoraussetzungen sollen auch in der Projektübersicht dargestellt werden.
 
-**Ergebnis:** Die Projektübersicht wurde um ein Feld "Teilnahmevoraussetzung" erweitert, wo diese nun dargestellt werden.
+**Ergebnis**    
+Die Projektübersicht wurde um ein Feld "Teilnahmevoraussetzung" erweitert, wo diese nun dargestellt werden.
 ____
 ### 	Epic 4: [Besserer Umgang mit großen Datenmengen](https://github.com/archi-lab/prox-backlog-ws19/issues/11)
-```diff
-- TBD: Beschreibung des Epics
-```
+Der Umgang des Prox mit viele Projekten soll verbessert werden. Dafür soll Paging eingebaut werden, um nicht nur 20 Projekte anzeigen zu können und mit den Daten aus dem Live System und einem zu entwickelden Test Tool getestet werden.
+
 ____
 #### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
 Im Project-Service sollen Testdaten erzeugt werden, mit denen das System im Bezug auf große Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
 
-**Ergebnis:** Im Project-Service gibt es eine Funktion zur Erzeugung von  Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
+**Ergebnis**    
+Im Project-Service gibt es eine Funktion zur Erzeugung von  Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist.  Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
 
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
 Um die Migrationsskripte zu testen sollte ein Backup der Produktionsumgebung eingespielt und alle Migrationsskripte ausgeführt werden. Dadurch soll sichergestellt werden, dass alle Daten erhalten bleiben und die Skripte fehlerfrei ausgeführt werden.   
 
-**Ergebnis:** Das Backup wurde lokal wiederhergestellt und die Migrationen beim Start des Project Service automatisch von Flyway ausgeführt. Dabei ist alles fehlerfrei durchgelaufen und die Projekte werden noch immer korrekt dargestellt.
+**Ergebnis**    
+Das Backup wurde lokal wiederhergestellt und die Migrationen beim Start des Project Service automatisch von Flyway ausgeführt. Dabei ist alles fehlerfrei durchgelaufen und die Projekte werden noch immer korrekt dargestellt.
 ____
 
 #### **Issue:** [Paging bei vielen verfügbaren Projekten in Übersicht und Suche](https://github.com/archi-lab/prox-web-client/issues/61)
@@ -166,7 +159,7 @@ ____
 ```
 
 
-**Ergebnis:**
+**Ergebnis**   
 
 ____
 ### 	Epic 5: [Decorator PP/BA/MA für Projekte](https://github.com/archi-lab/prox-backlog-ws19/issues/13)
@@ -177,7 +170,8 @@ ___
 
 Der Projekttyp eines Projekts, soll durch PP/BB/MA in der Projektübersicht angezeigt werden.
 
-**Ergebnis:** Das Layout eines Projekts in der Projektübersicht wurde um das Feld "Projekttypen" erweitert. Hier werden die dem Projekt zugeordneten Projekttypen wie (BA) Bachelorarbeit, (MA) Masterarbeit und (PP) Praxisprojekt angezeigt.
+**Ergebnis**   
+Das Layout eines Projekts in der Projektübersicht wurde um das Feld "Projekttypen" erweitert. Hier werden die dem Projekt zugeordneten Projekttypen wie (BA) Bachelorarbeit, (MA) Masterarbeit und (PP) Praxisprojekt angezeigt.
 
 ____
 
@@ -191,8 +185,7 @@ ____
 - TBD: Ergebnis
 ```
 
-
-**Ergebnis:**
+**Ergebnis**   
 
 ____
 
@@ -200,7 +193,8 @@ ____
 
 Damit die verschiedenen Stadien der Projekte besser unterschieden werden können, sollen die Labels verschiedene Farben zugewiesen bekommen. Durch einen Bug wurden zwei Stadien mit der gleichen Farbe angezeigt.
 
-**Ergebnis:** Der Bug wurde behoben und Projekte mit dem Status "Verfügbar" werden nun anstatt mit einem Blauen Label, jetzt mit einem grünen Label versehen.
+**Ergebnis**   
+Der Bug wurde behoben und Projekte mit dem Status "Verfügbar" werden nun anstatt mit einem Blauen Label, jetzt mit einem grünen Label versehen.
 ____
 
 #### Bug [Einheitlicher Name "Teilnahmevoraussetzungen" in Editor und Detail-Readonly-Darstellung (Project Service)](https://github.com/archi-lab/prox-project-service/issues/35)
@@ -209,6 +203,7 @@ ____
 
 Die Benennung von einem Label/Attribut sollte auf allen Seiten konsistent sein.
 
-**Ergebnis:** Das Label "Voraussetzung" wurde durch "Teilnahmevoraussetzungen" ersetzt.
+**Ergebnis**   
+Das Label "Voraussetzung" wurde durch "Teilnahmevoraussetzungen" ersetzt.
 ____
 
