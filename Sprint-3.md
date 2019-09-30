@@ -1,1 +1,24 @@
+# Sprint 3 - Search Microservice
+
 Zeitraum: 30.09.2019 bis 9.10.2019
+
+## Ziel des Sprints 
+Das Ziel dieses Sprints bestand nach Abstimmung im Sprint Planning darin, die Suche nach Projekten zu verbessern.
+Im letzten Sprint wurden Tags als eigener Microservice hinzugefügt. Um nun nach Projekten (Titel, Beschreibung, etc.) und den zugeordneten Tags suchen zu können, muss die Suche neu gestalltet werden. Da die Informationen über mehrere Services verteilt sind, soll ein neuer Search Service erstellt werden. Dieser soll alle für die Suchkriterien wichtigen Fehler des Project- und Tag-Service importieren und auf Suchanfragen die Verweise auf die jeweiligen Projekte liefern.
+
+
+## Epics/Issues
+Im Folgenden werden alle Epics (User Stories) und Issues (Aufgaben) für Sprint 3 aufgelistet, erläutert und deren Ergebnisse vorgestellt.
+Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung der Webseite werden direkt hier beschrieben. Komplexere Aufgaben verweisen immer auf die entsprechenden Wiki Seiten. Inhaltlich zusammenhängende Aufgaben werden meist in einem Text behandelt.   
+
+### 	Epic 1: [Umfassende "Google-Style"-Suche nach Stichworten in Beschreibung und Tags](https://github.com/archi-lab/prox-backlog-ws19/issues/20)
+Über eine Textbox sollen Projekte nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags gesucht werden können. Dabei ist eine Gewichtung der einzelnen Treffer zu erstellen.
+____
+
+
+### 	Epic 2: [Erweiterte Suche (dedizierte Suche nach Betreuer, Tags, (Kurz-)Beschreibung)](https://github.com/archi-lab/prox-backlog-ws19/issues/19)
+Es soll eine Möglichkeit geschaffen werden, um didiziert nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags suchen zu können. Nur diese Ergebnisse sollen angezeigt werden.
+____
+
+
+
