@@ -154,7 +154,7 @@ Im project-service sollen Testdaten erzeugt werden, mit denen das System im Bezu
 
 **Ergebnis**    
 Im Project-Service gibt es eine Funktion zur Erzeugung von Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" oder "test-big-data" aktiv ist.
-Siehe: [project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Weiteres/Erzeugen-großer-Datenmengen)
+Siehe: [project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Erzeugen-gro%C3%9Fer-Datenmengen)
 
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
