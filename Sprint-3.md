@@ -14,7 +14,14 @@ Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung de
 ### 	Epic 1: [Umfassende "Google-Style"-Suche nach Stichworten in Beschreibung und Tags](https://github.com/archi-lab/prox-backlog-ws19/issues/20)
 Über eine Textbox sollen Projekte nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags gesucht werden können. Dabei ist eine Gewichtung der einzelnen Treffer zu erstellen.
 ____
+#### **Issue:** [Neues Search service repository aufsetzen und eine pipeline konfigurieren](https://github.com/archi-lab/prox-backlog-ws19/issues/22)
+Die Suche nach Projekten soll in einen gesonderten Microservice ausgelagert werden, um diese später in verschiedenen Kontexten anwenden zu können. Dazu musste ein neues Github-Repository angelegt werden, damit in diesem ein neuer Such-Service angelegt werden konnte.
 
+
+**Ergebnis:**   
+[Search Service](https://github.com/Archi-Lab/prox-search-service)
+
+____
 
 ### 	Epic 2: [Erweiterte Suche (dedizierte Suche nach Betreuer, Tags, (Kurz-)Beschreibung)](https://github.com/archi-lab/prox-backlog-ws19/issues/19)
 Es soll eine Möglichkeit geschaffen werden, um didiziert nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags suchen zu können. Nur diese Ergebnisse sollen angezeigt werden.
