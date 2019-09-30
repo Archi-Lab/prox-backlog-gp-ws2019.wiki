@@ -22,7 +22,6 @@ Tags sollen in einen gesonderten Microservice ausgelagert werden, um diese spät
 **Ergebnis:**   
 [Tag Service](https://github.com/Archi-Lab/prox-tag-service)
 
-
 ____
 #### **Issue:** [Tag Konzept (neuer Service?) ausarbeiten](https://github.com/archi-lab/prox-backlog-ws19/issues/15)
 #### **Issue:** [Neues Tag Konzept implementieren](https://github.com/archi-lab/prox-tag-service/issues/1)
@@ -151,10 +150,11 @@ Der Umgang des Prox mit viele Projekten soll verbessert werden. Dafür soll Pagi
 
 ____
 #### **Issue:** [Testing-Tool zum Generieren großer Mengen an Test-Projekten](https://github.com/archi-lab/prox-project-service/issues/36)
-Im Project-Service sollen Testdaten erzeugt werden, mit denen das System im Bezug auf große Datenmengen getestet werden kann. Es handelt sich primär um Projekte und Tags, sowie dafür zusätzlich benötigte Daten.
+Im project-service sollen Testdaten erzeugt werden, mit denen das System im Bezug auf große Datenmengen getestet werden kann. Es werden dafür Projekte erzeugt im project-service. Dazu werden auch automatisch Tags im tag-service angelegt.
 
 **Ergebnis**    
-Im Project-Service gibt es eine Funktion zur Erzeugung von Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" aktiv ist. Zusätzlich wird dazu der Import von Moduldaten deaktiviert. Die Daten werden nicht persistent gespeichert.
+Im Project-Service gibt es eine Funktion zur Erzeugung von Testdaten, welche bei Systemstart ausgeführt wird. Sie wird nur ausgeführt, wenn das Profil "local-test-big-data" oder "test-big-data" aktiv ist.
+Siehe: [project-service](https://github.com/Archi-Lab/prox-project-service/wiki/Weiteres/Erzeugen-großer-Datenmengen)
 
 ____
 #### **Issue:** [Produktivdaten in in DB des GP-Branch einspielen und dann die Migration damit testen](https://github.com/archi-lab/prox-project-service/issues/23)
