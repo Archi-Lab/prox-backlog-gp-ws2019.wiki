@@ -82,6 +82,18 @@ Aufgrund des neuen Konzeptes für das Tag System ist es erforderlich, den Projec
 Die Datenbank wurde über das Migrationsskript V9__remove_tags.sql angepasst. Die Tabellen tag, project_tags und tag_counter wurden gelöscht.
 
 ____
+#### **Issue:** [Berechtigungen anpassen Keycloack für Tags](https://github.com/Archi-Lab/prox-project-service/issues/40)
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+Da die Tags aus dem project-service ausgelagert wurden, sind Berechtigungen bezüglich Tags im project-service nicht mehr nötig.
+
+**Ergebnis:**
+
+Die Keycloack Berechtigungen bezüglich Tags wurden gelöscht.
+
+____
 
 ### 	Epic 2: [Tag-Editor als MVP](https://github.com/archi-lab/prox-backlog-ws19/issues/6)
 Es soll eine erste Version eines Tag-Editors für Projekte angelegt werden. Dieser erlaubt es Tags für Projekte und später für weitere Entities anzulegen. Ausgelagert werden Tags dabei in einen eigenen Service.
