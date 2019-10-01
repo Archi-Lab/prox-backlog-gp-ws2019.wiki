@@ -23,6 +23,21 @@ Die Suche nach Projekten soll in einen gesonderten Microservice ausgelagert werd
 
 ____
 
+#### **Issue:** [Project Model im Search Service erstellen](https://github.com/archi-lab/prox-search-service/issues/1)
+Der Search Service soll dem Benutzer die Möglichkeit geben, nach Projekten zu Suchen. Dazu muss der Search Service alle Projekte kennen und benötigt dafür ein einges Datenmodel der Projekte. 
+
+**Ergebnis:**   
+Das Projekt Model wurde vom Project Service übernommen und einige Felder, welche nicht für die Suche benötigt werden (CreatorID, CreatorName), wurden entfernt. Auf die TagCollection wurde verzichtet, um nur die wirklich notwendigen Daten zu speichern. Jedes Projekt hat stattdessen eine eigene Liste von Tag Namen.
+____
+
+#### **Issue:** [Import der Projekte vom Project Service](https://github.com/archi-lab/prox-search-service/issues/2)
+#### **Issue:** [Import der Tags vom Tag Service](https://github.com/archi-lab/prox-search-service/issues/3)
+Damit der Search Service nach Projekten und Tags suchen kann, muss er diese zuerst selbst importieren.
+
+**Ergebnis:**   
+[Import von Projekten und Tags im Search Service](https://github.com/Archi-Lab/prox-search-service/wiki/Projekt-Import)
+____
+
 ### 	Epic 2: [Erweiterte Suche (dedizierte Suche nach Betreuer, Tags, (Kurz-)Beschreibung)](https://github.com/archi-lab/prox-backlog-ws19/issues/19)
 Es soll eine Möglichkeit geschaffen werden, um didiziert nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags suchen zu können. Nur diese Ergebnisse sollen angezeigt werden.
 ____
