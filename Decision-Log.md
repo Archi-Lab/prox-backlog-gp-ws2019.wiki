@@ -1,3 +1,9 @@
+## Sprint 1
+
+```diff
+- TBD
+```
+
 ## 04.09.2019
 
 ### UI: Alle Module eines Studiengangs auswählen
@@ -24,3 +30,16 @@ Kleine Ändeurngen (Upates, etc.) können vom Teams selbstständig als Issues an
 Da die bisherigen Aufgaben des Sprints relativ schnell abgearbeitet werden konnten, wird mit der Konzeption und Implementierung des Tags Systems begonnen.   
    
 **Ergebnis:** [Sprint 1: Tag System](Sprint-1#epic-4-tag-editor)
+
+## Sprint 2
+Warum Tags als eigener Microservice?
+```diff
+- TBD
+```
+
+
+## Sprint 3
+Warum die Suche als eigener Microservice?
+```diff
+- TBD
+```
