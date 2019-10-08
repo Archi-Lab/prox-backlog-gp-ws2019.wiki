@@ -37,10 +37,21 @@ Damit der Search Service nach Projekten und Tags suchen kann, muss er diese zuer
 **Ergebnis:**   
 [Import von Projekten und Tags im Search Service](https://github.com/Archi-Lab/prox-search-service/wiki/Projekt-Import)
 ____
+#### **Issue:** [Umfassende Suche im Frontend anlegen](https://github.com/Archi-Lab/prox-web-client/issues/67)
+Als Studierende/r möchte ich vereinfacht (mit nur einem Eingabefeld) nach Projekten suchen können, indem ich Stichworte für Tags, Betreuer und Stichwort in (Kurz-)Beschreibung oder Teilnahmevoraussetzung angebe.
 
+**Ergebnis:**   
+[Suche im Frontend](https://github.com/Archi-Lab/prox-web-client/wiki/Projektübersicht)
+____
 ### 	Epic 2: [Erweiterte Suche (dedizierte Suche nach Betreuer, Tags, (Kurz-)Beschreibung)](https://github.com/archi-lab/prox-backlog-ws19/issues/19)
 Es soll eine Möglichkeit geschaffen werden, um didiziert nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags suchen zu können. Nur diese Ergebnisse sollen angezeigt werden.
 ____
+#### **Issue:** [Erweiterte Suche im Frontend anlegen](https://github.com/Archi-Lab/prox-web-client/issues/66)
+Als Studierende/r möchte ich gezielt nach Projekten suchen können, indem ich dedizierte Stichworte für Tags, Betreuer und Stichwort in (Kurz-)Beschreibung oder Teilnahmevoraussetzung angebe. Wenn nur einem der Kategorien Stichworte angegeben sind, werden die woanders nicht gesucht.
 
+
+**Ergebnis:**   
+[Suche im Frontend](https://github.com/Archi-Lab/prox-web-client/wiki/Projektübersicht)
+____
 
 
