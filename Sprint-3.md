@@ -42,9 +42,19 @@ Als Studierende/r möchte ich vereinfacht (mit nur einem Eingabefeld) nach Proje
 
 **Ergebnis:**   
 [Suche im Frontend](https://github.com/Archi-Lab/prox-web-client/wiki/Projektübersicht)
+
+____
+
+#### **Issue:** [Search Service Suchfunktion schreiben](https://github.com/Archi-Lab/prox-search-service/issues/6)
+Damit der Search Service auch nach Projekten suchen kann, muss die entsprechende Logik im Service implementiert werden.
+
+
+**Ergebnis:**   
+[Suchfunktionen](https://github.com/Archi-Lab/prox-search-service/wiki/Projekt-Suche)
+
 ____
 ### 	Epic 2: [Erweiterte Suche (dedizierte Suche nach Betreuer, Tags, (Kurz-)Beschreibung)](https://github.com/archi-lab/prox-backlog-ws19/issues/19)
-Es soll eine Möglichkeit geschaffen werden, um didiziert nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags suchen zu können. Nur diese Ergebnisse sollen angezeigt werden.
+Es soll eine Möglichkeit geschaffen werden, um didiziert nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags suchen zu können. Nur diese Ergebnisse sollen angezeigt werden.    
 ____
 #### **Issue:** [Erweiterte Suche im Frontend anlegen](https://github.com/Archi-Lab/prox-web-client/issues/66)
 Als Studierende/r möchte ich gezielt nach Projekten suchen können, indem ich dedizierte Stichworte für Tags, Betreuer und Stichwort in (Kurz-)Beschreibung oder Teilnahmevoraussetzung angebe. Wenn nur einem der Kategorien Stichworte angegeben sind, werden die woanders nicht gesucht.
@@ -52,6 +62,39 @@ Als Studierende/r möchte ich gezielt nach Projekten suchen können, indem ich d
 
 **Ergebnis:**   
 [Suche im Frontend](https://github.com/Archi-Lab/prox-web-client/wiki/Projektübersicht)
+
+____
+
+### 	Epic 3: [Decorator PP/BA/MA für Projekte)](https://github.com/Archi-Lab/prox-backlog-ws19/issues/13)
+In der Projektübersicht sollen die Projekttypen (PP/BA/MA) für jedes Projekt angezeigt werden. 
+    
+**Ergebnis:**   
+[Darstellung der Projekttypen](https://github.com/Archi-Lab/prox-web-client/wiki/Projekt%C3%BCbersicht#darstellung)
+
 ____
 
 
+### Sonstiges (ohne Epic)
+Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
+____
+#### **Issue:** [Angular Update](https://github.com/Archi-Lab/prox-backlog-ws19/issues/4)
+
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+____
+#### **Issue:** [Timer für Logout](https://github.com/Archi-Lab/prox-backlog-ws19/issues/26)
+
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+
+#### **Issue:** [Auto-Save]()
+
+```diff
+- TBD: Issue verlinken
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
