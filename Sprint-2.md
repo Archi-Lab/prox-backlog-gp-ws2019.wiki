@@ -82,10 +82,6 @@ Die Datenbank wurde über das Migrationsskript V9__remove_tags.sql angepasst. Di
 
 ____
 #### **Issue:** [Berechtigungen anpassen Keycloack für Tags](https://github.com/Archi-Lab/prox-project-service/issues/40)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
 Da die Tags aus dem project-service ausgelagert wurden, sind Berechtigungen bezüglich Tags im project-service nicht mehr nötig.
 
 **Ergebnis:**
@@ -108,8 +104,6 @@ ____
 #### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
 ```diff
 - TBD: Beschreibung
-- TBD: Was musste nach Sprint 1 noch gemacht werden
-- TBD: Verlinkung setzen
 - TBD: Ergebnis
 ```
 
