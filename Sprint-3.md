@@ -14,9 +14,11 @@ Die Umsetzung von kleinen Aufgaben, wie z. B. bei Änderungen der Darstellung de
 ### 	Epic 1: [Umfassende "Google-Style"-Suche nach Stichworten in Beschreibung und Tags](https://github.com/archi-lab/prox-backlog-ws19/issues/20)
 Über eine Textbox sollen Projekte nach Titel, Betreuer, (Kurz-)Beschreibung, Teilnahmevoraussetzungen und Tags gesucht werden können. Dabei ist eine Gewichtung der einzelnen Treffer zu erstellen.
 ____
-#### **Issue:** [Neues Search service repository aufsetzen und eine pipeline konfigurieren](https://github.com/archi-lab/prox-backlog-ws19/issues/22)
-Die Suche nach Projekten soll in einen gesonderten Microservice ausgelagert werden, um diese später in verschiedenen Kontexten anwenden zu können. Dazu musste ein neues Github-Repository angelegt werden, damit in diesem ein neuer Such-Service angelegt werden konnte.
+#### **Issue:** [Search Service anlegen](https://github.com/Archi-Lab/prox-backlog-ws19/issues/23)
 
+#### **Issue:** [Neues Search service repository aufsetzen und eine pipeline konfigurieren](https://github.com/archi-lab/prox-backlog-ws19/issues/22)
+
+Die Suche nach Projekten soll in einen gesonderten Microservice ausgelagert werden, um diese später in verschiedenen Kontexten anwenden zu können. Dazu musste ein neues Github-Repository angelegt werden, damit in diesem ein neuer Such-Service angelegt werden konnte.
 
 **Ergebnis:**   
 [Search Service](https://github.com/Archi-Lab/prox-search-service)
@@ -48,9 +50,40 @@ ____
 #### **Issue:** [Search Service Suchfunktion schreiben](https://github.com/Archi-Lab/prox-search-service/issues/6)
 Damit der Search Service auch nach Projekten suchen kann, muss die entsprechende Logik im Service implementiert werden.
 
+**Ergebnis:**   
+[Suchfunktionen](https://github.com/Archi-Lab/prox-search-service/wiki/Projekt-Suche)
+
+____
+
+#### **Issue:** [Routen Security anpassen](https://github.com/Archi-Lab/prox-search-service/issues/7)
+Der search-service stellt nur Suchfuntkionen bereit. Daher sind nur die HTTP Funktionen "get", "head" und "options" erlaubt. Alle anderen Funktionen sind verboten.
+
+**Ergebnis:**   
+[Berechtigungen](https://github.com/Archi-Lab/prox-search-service/wiki/Berechtigungen)
+
+____
+
+#### **Issue:** [Such Controller erstellen mit Paging](https://github.com/Archi-Lab/prox-search-service/issues/4)
+Es soll ein Controller erstellt werden, welcher alle benötigten Suchfuntkionen beinhaltet mit der spezifischen Suchlogik. Dabei soll der Rückgabetype "Json" sein, und darin sollen paging Informationen sowie Links enthalten sein.
 
 **Ergebnis:**   
 [Suchfunktionen](https://github.com/Archi-Lab/prox-search-service/wiki/Projekt-Suche)
+
+____
+
+#### **Issue:** [Links discoverable machen für den Controller](https://github.com/Archi-Lab/prox-search-service/issues/5)
+Die im Controller definierten Funktionen sollen über die root "/" der search-servies auffindbar sein.  
+
+**Ergebnis:**   
+[Links](https://github.com/Archi-Lab/prox-search-service/wiki/Links)
+
+____
+
+#### **Issue:** [Api Gateway Route anpassen](https://github.com/Archi-Lab/prox-api-gateway/issues/4)
+Es wurden die Routen "/search/\*\*" und "/profile/search/\*\*" im API gateway eingetragen für den search-service.
+
+**Ergebnis:**   
+[API Gateway](https://github.com/Archi-Lab/prox-api-gateway/wiki)
 
 ____
 ### 	Epic 2: [Erweiterte Suche (dedizierte Suche nach Betreuer, Tags, (Kurz-)Beschreibung)](https://github.com/archi-lab/prox-backlog-ws19/issues/19)
@@ -73,8 +106,20 @@ In der Projektübersicht sollen die Projekttypen (PP/BA/MA) für jedes Projekt a
 
 ____
 
+### Epic 3: [Warnung des Nutzers vor ungewolltem Session-Timeout)](https://github.com/Archi-Lab/prox-backlog-ws19/issues/18)
+
+
+#### **Issue:** [Timer für Logout](https://github.com/Archi-Lab/prox-backlog-ws19/issues/26)
+
+```diff
+- TBD: Beschreibung
+- TBD: Ergebnis
+```
+
+____
 
 ### Sonstiges (ohne Epic)
+
 Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
 ____
 #### **Issue:** [Angular Update](https://github.com/Archi-Lab/prox-backlog-ws19/issues/4)
@@ -83,13 +128,8 @@ ____
 - TBD: Beschreibung
 - TBD: Ergebnis
 ```
-____
-#### **Issue:** [Timer für Logout](https://github.com/Archi-Lab/prox-backlog-ws19/issues/26)
 
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+____
 
 #### **Issue:** [Auto-Save]()
 
