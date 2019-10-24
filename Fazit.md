@@ -13,11 +13,11 @@ Durch die Gestaltung des Projektes als Blockkurs konnte sich intensiv mit dem Pr
 
 ## Teamdynamik
 
-Das entwickelnde Team bestand aus fünf Programmieren, wobei sich davon zwei primär um das Frontend und drei primär um das Backend gekümmert haben. Am Frontend konnten zwei Programmierer dank der Komponentenartigen Architektur parallel arbeiten. Am Backend wurde dies durch die verschiedenen Microservices gewährleistet.
+Das entwickelnde Team bestand aus fünf Programmierern, wobei sich davon zwei primär um das Frontend und drei primär um das Backend gekümmert haben. Am Frontend konnten zwei Programmierer dank der Komponentenartigen Architektur parallel arbeiten. Am Backend wurde dies durch die verschiedenen Microservices gewährleistet.
 
 ## Erlangtes Wissen
 
-Durch die aufteilung der Programmierer auf das Frontend und Backend konnten die Frontend Programmierer ihre Fähigkeiten im Bereich der Typescript/ Angular Programmierung und die Backend Programmierer ihre Fähigkeiten im Bereich der Java/ Spring/ Microservice Programmierung ausbauen. Damit jedoch alle Teammitglieder sowohl im Frontend als auch im Backend Bereich neues Wissen erlangen konnten, wurde implementierte Lösungen aus beiden Bereichen öfters vorgestellt und diskutiert.
+Durch die Aufteilung der Programmierer auf das Frontend und Backend konnten die Frontend Programmierer ihre Fähigkeiten im Bereich der Typescript/ Angular Programmierung und die Backend Programmierer ihre Fähigkeiten im Bereich der Java/ Spring/ Microservice Programmierung ausbauen. Damit jedoch alle Teammitglieder sowohl im Frontend als auch im Backend Bereich neues Wissen erlangen konnten, wurden implementierte Lösungen aus beiden Bereichen öfters vorgestellt und diskutiert.
 
 ## Ausblick
 
