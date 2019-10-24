@@ -102,14 +102,10 @@ Es wurde ein Filter "TagCollectionCreator" erstellt, welche auf REST Anfragen au
 
 ____
 #### **Issue:** [Im Projekteditor Tags einem Projekt zuordnen](https://github.com/archi-lab/prox-web-client/issues/55)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+Tags sollen ähnlich wie bei Wordpress zu einem Projekt hinzugefügt werden können. Bei der Auswahl und Eingabe von Tags soll der Nutzer zusätzlich durch eine automatische Vervollständigung und Vorschlägen für passende Tags unterstützt werden.
 
 **Ergebnis**   
-
-
+Eine Dokumentation der Implementation ist im entsprechenden [Wiki Eintrag](https://github.com/Archi-Lab/prox-web-client/wiki/Tags) des Frontend zu finden.
 
 ____
 
@@ -159,13 +155,10 @@ Das Backup wurde lokal wiederhergestellt und die Migrationen beim Start des Proj
 ____
 
 #### **Issue:** [Paging bei vielen verfügbaren Projekten in Übersicht und Suche](https://github.com/archi-lab/prox-web-client/issues/61)
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+Durch das automatische Paging im Backend werden im Frontend ab einer bestimmten Anzahl keine neuen Projekte mehr angezeigt. Das Frontend soll das Paging von Projekten reflektieren und eine Navigation durch mehrer Seiten von Projekten ermöglichen.
 
-
-**Ergebnis**   
+**Ergebnis**
+Die Liste der Projekte in der Projektübersicht wurde erweitert, sie weißt auf das Vorhandensein von mehreren Seiten hin und ermöglicht dem Nutzer zwischen Seiten zu navigieren. [Frontend Wiki Pagination](https://github.com/Archi-Lab/prox-web-client/wiki/Projekt%C3%BCbersicht#pagination)
 
 ____
 ### 	Epic 5: [Decorator PP/BA/MA für Projekte](https://github.com/archi-lab/prox-backlog-ws19/issues/13)
