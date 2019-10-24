@@ -110,12 +110,10 @@ ____
 
 
 #### **Issue:** [Timer für Logout](https://github.com/Archi-Lab/prox-backlog-ws19/issues/26)
+Der Nutzer soll über den Status seiner aktuellen Session informiert sein.
 
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
-
+**Ergebnis:**
+[Frontend Wiki Logout-Timer](https://github.com/Archi-Lab/prox-web-client/wiki/Logout-Timer)
 ____
 
 ### Sonstiges (ohne Epic)
@@ -123,18 +121,15 @@ ____
 Alle Issues die keinen Epic zugeordnet werden, wie z. B. Refactoring.
 ____
 #### **Issue:** [Angular Update](https://github.com/Archi-Lab/prox-backlog-ws19/issues/4)
+Angular 9 steht vor der Tür, das Frontend hängt allerdings noch immer bei 7 fest. Angular Updates sollten zeitnah integriert werden um Kompatibilitätsprobleme zu verhindern und neue Features und Verbesserungen einsetzen zu können.
 
-```diff
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+**Ergebnis:**  
+Die benutzte HAL Komponente blockiert ein Update auf Angular 8. Eventuell sollte die aktuell benutzte Komponente in einer zukünftigen Version ersetzt werden, da sie anscheinend nicht (mehr) gut gepflegt wird.
 
 ____
 
-#### **Issue:** [Auto-Save]()
+#### **Issue:** [Auto-Save](https://github.com/Archi-Lab/prox-backlog-ws19/issues/18)
+Eingegebene Daten können aus verschiedenen Gründen verloren gehen, das wäre bei größeren Änderungen sehr ärgerlich.
 
-```diff
-- TBD: Issue verlinken
-- TBD: Beschreibung
-- TBD: Ergebnis
-```
+**Ergebnis:**  
+Die im Projekteditor eingegeben Daten werden bei neuen Projekten periodisch im Local-Storage des Browsers gespeichert. Wird die Eingabemaske unerwartet geschlossen, werden die Daten beim erneuten aufrufen der Maske wiederhergestellt.
