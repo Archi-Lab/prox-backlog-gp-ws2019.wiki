@@ -3,7 +3,7 @@
 Zeitraum: 16.09.2019 bis 25.09.2019
 
 ## Ziel des Sprints 
-Das Ziel dieses Sprints bestand nach Abstimmung im Sprint Planning darin, den im ersten Sprint entwickelten Tag MVP in einen eigenen Microservice auszulagern. Grundlage dafür ist das im Sprint 1 entwickelte [Tag Konzept](tag-konzept). Jedem Tag Parent (Projekt, Profil, ...) sollen Tags zugeordnet werden, welche vom Tag Service verwaltet werden. Dieser soll in der Lage sein für gegeben Tags auf Grundlage seiner Daten Vorschläge für weitere passende Tags anzubieten.
+Das Ziel dieses Sprints bestand nach Abstimmung im Sprint Planning darin, den im ersten Sprint entwickelten Tag MVP in einen eigenen Microservice auszulagern ([Begründung](Decision-Log#sprint-2---tag-service-als-eigener-microservice)). Grundlage dafür ist das im Sprint 1 entwickelte [Tag Konzept](tag-konzept). Jedem Tag Parent (Projekt, Profil, ...) sollen Tags zugeordnet werden, welche vom Tag Service verwaltet werden. Dieser soll in der Lage sein für gegeben Tags auf Grundlage seiner Daten Vorschläge für weitere passende Tags anzubieten.
 
 Zusätzlich sollten Projekte in der Projektübersicht kompakter und effizienter dargestellt und auch große Mengen von Projekten angezeigt werden können.
 
