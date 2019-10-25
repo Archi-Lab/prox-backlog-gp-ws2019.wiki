@@ -1,10 +1,4 @@
-## Sprint 1
-
-```diff
-- TBD
-```
-
-## 04.09.2019
+## Sprint 1 - 04.09.2019
 
 ### UI: Alle Module eines Studiengangs auswählen
 Es soll eine zusätzliche Möglichkeit geben, alle Studiengänge/Module auszuwählen.
@@ -31,15 +25,12 @@ Da die bisherigen Aufgaben des Sprints relativ schnell abgearbeitet werden konnt
    
 **Ergebnis:** [Sprint 1: Tag System](Sprint-1#epic-4-tag-editor)
 
-## Sprint 2
-Warum Tags als eigener Microservice?
-```diff
-- TBD
-```
+## Sprint 2 - Tag-Service als eigener Microservice
+Für den zweiten Sprint wurde entschieden, das Tag System aus dem Project Service zu extrahieren und daraus einen eigenständigen Microservice zu erstellen. Dies hatte die folgenden Gründe:
+ - Tags sollen langfristig nicht nur Projekten sondern auch z. B. Profilen zugeordnet werden.
+ - Vorschläge für Tags sollen berechnet werden. Dies ist keine direkte Aufgabe des Project Service.
+ - Lerneffekt: Wir konnten selbst einen weiteren Microservice aufsetzen.
+ - Parallelisierung der Aufgaben wurde erleichert. Durch mehr Services müssen weniger Teammitglieder am gleichen Service arbeit, was die Konflikte reduziert.
 
-
-## Sprint 3
-Warum die Suche als eigener Microservice?
-```diff
-- TBD
-```
+## Sprint 3 - Search-Service als eigener Microservice
+Nachdem im zweiten Sprint die Tags in einen eigenen Microservice ausgelagert wurden, musste die Suche auch als eigener Service umgesetzt werden, da nach Informationen aus Project und Tag Service gleichzeitig gesucht werden muss. Dazu muss der Search Service die Projekte und Tags importieren und zusammenführen. [Dies ist keine optimale Lösung](Fazit#ausblick). 
